@@ -1,0 +1,224 @@
+---
+title: "4.1 - Graphing Polynomials"
+---
+
+{{< include preamble.qmd >}}
+
+## Polynomial Functions 
+
+* A **monomial** is a number, a variable, or the product of a number and one or more variables with **whole number** exponents. 
+* Examples: 
+
+\vspace{3em}
+
+* A **polynomial** is a monomial or a sum of monomials. 
+* Examples: 
+
+\vspace{3em}
+
+A **polynomial function** has the form: 
+$$
+f(x)=\textcolor{blue}{a_n}x^{\textcolor{red}{n}} +a_{n-1}x^{n-1}+\cdots+a_1 x+\textcolor{green}{a_0}
+$$
+
+* $a_n \ne 0$ 
+* Exponents are whole numbers 
+* Coefficients are real numbers 
+* $a_n$ is the $\color{blue}{\text{leading coefficient}}$ 
+* $n$ is the $\color{red}{\text{degree}}$ 
+* and $a_0$ is the $\color{blue}{\text{constant term}}$ 
+* A polynomial function is in **standard form** when its terms are written in descending order of exponents from left to right 
+
+Summary of common polynomial functions: 
+
+::: {#tbl-tbl1 tbl-pos="h"}
+```{=latex}
+\begin{tabular}{l | l | l | l}
+
+\multicolumn{4}{c}{Common Polynomial Functions} \\
+\hline 
+Degree & Type & Standard Form & Example \\
+\hline
+0 & Constant & $f(x)=a_0$ & $f(x)=5$ \\
+1 & Linear & $f(x)=a_1 x+a_0$ & $f(x)=2x-8$ \\
+2 & Quadratic & $f(x)=a_2 x^2+a_1 x+a_0$ & $f(x)=3x^2+x-1$ \\
+3 & Cubic & $f(x)=a_3 x^3 + a_2 x^2+a_1 x+a_0$ & $f(x)=x^3-x^2+3x$ \\
+4 & Quartic & $f(x)=a_4 x^4 + a_3 x^3 + a_2 x^2+a_1 x+a_0$ & $f(x)=x^4+2x-1$ \\
+\end{tabular}
+```
+
+:::
+
+### Example 1 - Identifying Polynomal Functions 
+
+Determine whether each function is a polynomial. If so, write it in standard form and state its degree, type, and leading coefficient 
+
+a. $f(x)=-2x^3+5x+8$ 
+
+\vspace{4em} 
+
+b. $g(x)=-0.8x^3+\sqrt{2}x^4-12$ 
+
+\vspace{4em}
+
+c. $h(x)=-x^2+7x^{-1}+4x$ 
+
+\vspace{4em}
+
+d. $k(x)=x^2 + 3^x$ 
+
+\vspace{4em}
+
+### Example 2 - Evaluating a polynomial function 
+
+Evaluate $f(x)=2x^4-8x^2+5x-7$ when $x=3$ 
+
+\vspace{5em}
+
+## End behavior of polynomial functions 
+
+The end behavior of a function is the behavior of the graph as $x$ approaches positive infinity (+$\infty$) or negative infinity (-$\infty$). For a polynomial, end behavior is determined by the function's degree and the sign of its leading coefficient. 
+
+**Explore in Desmos!** 
+
+::: {.callout-note icon="false"}
+### End behavior of polynomial functions 
+
+
+
+::: 
+
+```{r}
+# Base plot theme
+base_theme <- theme_minimal(base_size = 12) +
+    theme(axis.title = element_blank(),
+          axis.text = element_blank(),
+          panel.grid = element_blank())
+
+# Odd degree, positive leading coefficient
+p1 <- ggplot(data.frame(x = seq(-2, 2, 0.01)), aes(x, y = x^3-2*x)) +
+    geom_hline(yintercept = 0) +
+    geom_vline(xintercept = 0) +
+    geom_line(color = "blue", linewidth = 1, linetype = "dashed") +
+    #coord_fixed(ratio = 1) +
+    base_theme
+
+# Odd degree, negative leading coefficient
+p2 <- ggplot(data.frame(x = seq(-2, 2, 0.01)), aes(x, y = -x^3+2*x)) +
+    geom_hline(yintercept = 0) +
+    geom_vline(xintercept = 0) +
+    geom_line(color = "blue", linewidth = 1, linetype = "dashed") +
+    #coord_fixed(ratio = 1) +
+    base_theme
+
+# Even degree, positive leading coefficient
+p3 <- ggplot(data.frame(x = seq(-2, 2, 0.01)), aes(x, y = x^2)) +
+    geom_hline(yintercept = 0) +
+    geom_vline(xintercept = 0) +
+    geom_line(color = "blue", linewidth = 1, linetype = "dashed") +
+    #coord_fixed(ratio = 1, ylim = c(-1, 5)) +
+    base_theme
+
+# Even degree, negative leading coefficient
+p4 <- ggplot(data.frame(x = seq(-2, 2, 0.01)), aes(x, y = -x^2)) +
+    geom_hline(yintercept = 0) +
+    geom_vline(xintercept = 0) +
+    geom_line(color = "blue", linewidth = 1, linetype = "dashed") +
+    #coord_fixed(ratio = 1, ylim = c(-5, 2)) +
+    base_theme
+
+ggsave("odd_positive.png", p1, width = 3, height = 3, dpi = 300)
+ggsave("odd_negative.png", p2, width = 3, height = 3, dpi = 300)
+ggsave("even_positive.png", p3, width = 3, height = 3, dpi = 300)
+ggsave("even_negative.png", p4, width = 3, height = 3, dpi = 300)
+```
+
+## End Behavior of Polynomial Functions
+
+::: {layout-ncol=2}
+
+:::{#oddpos}
+**Degree:** odd  
+**Leading coefficient:** positive  
+
+![](odd_positive.png){fig-pos="H" fig-align="center" width=50%}
+
+$f(x) \to -\infty$ as $x \to -\infty$  
+$f(x) \to +\infty$ as $x \to +\infty$ 
+:::
+
+:::{#oddneg} 
+**Degree:** odd  
+**Leading coefficient:** negative  
+
+![](odd_negative.png){fig-pos="H" fig-align="center" width=50%}
+
+$f(x) \to +\infty$ as $x \to -\infty$  
+$f(x) \to -\infty$ as $x \to +\infty$ 
+:::
+
+:::
+
+---
+
+::: {layout-ncol=2}
+
+:::{#evenpos}
+**Degree:** even  
+**Leading coefficient:** positive  
+
+![](even_positive.png){fig-pos="H" fig-align="center" width=50%}
+
+$f(x) \to +\infty$ as $x \to -\infty$  
+$f(x) \to +\infty$ as $x \to +\infty$
+:::
+
+:::{#evenneg}
+**Degree:** even  
+**Leading coefficient:** negative  
+
+![](even_negative.png){fig-pos="H" fig-align="center" width=50%}
+
+$f(x) \to -\infty$ as $x \to -\infty$  
+$f(x) \to -\infty$ as $x \to +\infty$
+:::
+
+:::
+
+### Example 3 - Describe end behavior 
+
+Describe the end behavior of $f(x)=-0.5x^4 +2.5x^2+x-1$ 
+
+\vspace{5em} 
+
+### Example 4 - Graphing Polynomial Functions 
+
+Graph $f(x)=-x^3+x^2+3x-3$ 
+
+\vspace{7em}
+
+```{r}
+blank_axes(xlim = c(-5,5),ylim=c(-5,5),x_breaks = -5:5,y_breaks=-5:5)
+```
+
+### Example 5 - Modeling life 
+
+The African wild dog is one of the most endangered carnivores on Earth. The estimated population of African wild dogs under human care can be modeled by the polynomial function 
+
+$$ 
+P(t)=0.368t^3-11.45t^2+109.5t+286
+$$ 
+
+Where $t$ represents the number of years after 2000. 
+
+a. Use technology to graph the function for $1\le t \le 18$. Describe the behavior of the graph on this interval. 
+
+\vspace{10em}
+
+b. What is the average rate of change in the number of dogs from 2001 to 2018? 
+
+\vspace{5em}
+
+c. Do you think this model can be used for years after 2018? 
+
+\vspace{4em}

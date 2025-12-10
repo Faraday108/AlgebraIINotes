@@ -1,0 +1,19 @@
+{
+  "hash": "227f72bd5db55138a7af219224af3ded",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Chapter 4 Introduction\"\n---\n\n\n\n\n* In **Chapter 1** we studied $x$ \n* In **Chapter 2 and 3** we studied $x^2$ \n* Now in **Chapter 4** we will study $x^3$, $x^4$, ..., $x^n$ \n\n\n**4.1:** Graphing Polynomials \n\n**4.2:** Adding, subtracting, multiplying polynomials \n\n**4.3:** Dividing polynomials \n\n**4.4:** Factoring polynomials \n\n**4.5:** Solving polynomial equations \n\n**4.6:** The fundamental theorem of algebra \n\n**4.7:** Transformations of polynomial functions \n\n**4.8:** Analyzing graphs of polynomial functions \n\n**4.9:** Modeling with polynomial functions \n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {
+      "knitr": [
+        "{\"type\":\"list\",\"attributes\":{},\"value\":[]}"
+      ]
+    },
+    "preserve": null,
+    "postProcess": false
+  }
+}

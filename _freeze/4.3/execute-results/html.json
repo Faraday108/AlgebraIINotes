@@ -1,0 +1,15 @@
+{
+  "hash": "ab9cac535de2f2aff994ab6648e597d9",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"4.3 - Dividing Polynomials\"\n---\n\n\n\n\n\n\n\n\n\n\n\nRecall integer division: \n\n* When dividing a number $n$ by a divisor $d$, you get a quotient $q$ and a remainder $r$ \n\n$$\n\\frac{n}{q}=q+\\frac{r}{q}\n$$\n\nFor example: \n\n$$\n\\frac{19}{4}=4+\\frac{3}{4}\n$$\n\nLet's rewrite this for polynomials: \n\n* When dividing a polynomial $f(x)$ by a nonzero polynomial divisor $d(x)$, you get a quotient polynomial $q(x)$ and a remainder polynomial $r(x)$. \n\n$$\n\\frac{f(x)}{d(x)}=q(x)+\\frac{r(x)}{q(x)}\n$$\n\n* The degree of the divisor $d(x)$ should be less than or equal to the dividend $f(x)$ \n* The degree of the remainder $r(x)$ must be less than the degree of the divisor \n* If the remainder is 0, the divisor *divides evenly* into the dividend \n\n## Polynomial Long Division \n\nDivide $2x^4+3x^3+5x-1$ by $x^2+3x+2$ \n\n* Write in the same format you use when dividing numbers \n* Include a \"0\" as the coefficient for missing terms \n* Divide the term with the highest power in what is left of the dividend by the first term of the divisor \n\n\\vspace{10em} \n\n## Synthetic Division \n\n* Shortcut for dividing polynomials by binomials of the form $x-k$ \n\nDivide $-x^3+4x^2+9$ by $x-3$ \n\n**Step 1** \n: Write coefficients of dividend in order of descending exponents. Include \"0\" for missing terms. Write $k$ to the left of the vertical bar. \n\n\\[\n\\begin{tikzpicture}[font=\\small, every node/.style={inner sep=2pt}]\n    % Draw division bar\n    \\draw (0,0) -- (5,0);\n    \\draw (0,0) -- (0,-2.2);\n    \n    % Dividend coefficients\n    \\node at (0.5,0) {2};\n    \\node at (1.5,0) {3};\n    \\node at (2.5,0) {-5};\n    \\node at (3.5,0) {0};\n    \\node at (4.5,0) {4};\n    \n    % Divisor value\n    \\node at (-0.5,-0.9) {$-2$};\n    \n    % Bring down first term\n    \\node at (0.5,-0.9) {2};\n    \n    % Multiplications and additions\n    \\node[gray] at (1.0,-1.4) {$\\times -2$};\n    \\node at (1.5,-1.8) {-4};\n    \n    \\node[gray] at (2.0,-1.4) {$\\times -2$};\n    \\node at (2.5,-1.8) {2};\n    \n    \\node[gray] at (3.0,-1.4) {$\\times -2$};\n    \\node at (3.5,-1.8) {-4};\n    \n    \\node[gray] at (4.0,-1.4) {$\\times -2$};\n    \\node at (4.5,-1.8) {8};\n    \n    % Result line\n    \\draw (0,-2.0) -- (5,-2.0);\n    \n    % Sum results\n    \\node at (1.5,-2.2) {-1};\n    \\node at (2.5,-2.2) {-3};\n    \\node at (3.5,-2.2) {-4};\n    \\node at (4.5,-2.2) {12};\n\\end{tikzpicture}\n\\]\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

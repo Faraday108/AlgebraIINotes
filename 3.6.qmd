@@ -1,0 +1,115 @@
+---
+title: "3.6 - Quadratic Inequalities"
+execute: 
+    echo: false
+---
+
+{{< include preamble.qmd >}}
+
+::: {.callout-tip icon="false"}
+## Objectives  
+
+* **Graph** quadratic inequalities in **two** variables 
+* **Solve** quadratic inequalities in **one** variable 
+
+::: 
+
+A **quadratic inequality in two variables**, $x$ and $y$, can be written in one of the following forms: 
+
+$$
+\begin{aligned}
+y&<ax^2+bx+c \\
+y&>ax^2+bx+c \\
+y&\le ax^2+bx+c \\
+y&\ge ax^2+bx+c
+\end{aligned}
+$$
+
+::: {.callout-note icon="false"}
+## Graphing a Quadratic Inequality in Two Variables  
+
+**Step 1** 
+: Graph the parabola with the equation $y=ax^2+bx+c$. Make the parabola *dashed* for inequalities with $<$ or $>$ and *solid* for inequalities with $\le$ or $\ge$
+
+**Step 2** 
+: Test a point $(x,y)$ that does not lie on the parabola to determine whether the point is a solution of the inequality. A convenient test point often has $x$-coordinate 0. 
+
+**Step 3** 
+: When the test point is a solution, shade the region of the plane that contains the point. When the test point is not a solution, shade the region that does not contain the point
+
+::: 
+
+### Example 1 
+Graph $y < -x^2-2x-1$ 
+
+```{r}
+#| out.width: "70%"
+blank_axes(xlim=c(-7,4),ylim=c(-9,2),x_breaks = c(-7:4),y_breaks=c(-9:2))
+```
+
+## Graphing a System of Quadratic Inequalities 
+
+* A **system of quadratic inequalities** is a set of two or more quadratic inequalities in the same variables 
+* Graphing follows the same procedures, except the shaded region is the *overlap* the solution of all the graphs 
+
+### Example 2 
+Graph the system of quadratic inequalities: 
+
+$$
+\begin{aligned}
+y&<-x^2+3 \\
+y&\ge x^2+2x-3
+\end{aligned}
+$$
+
+```{r}
+#| out-width: "70%"
+blank_axes(xlim=c(-4,7),ylim=c(-6,5),x_breaks = c(-4:7),y_breaks=c(-6:5))
+```
+
+## Solving quadratic inequalities in one variable 
+
+A **quadratic inequality in one variables**, $x$, can be written in one of the following forms: 
+
+$$
+\begin{aligned}
+0&<ax^2+bx+c \\
+0&>ax^2+bx+c \\
+0&\le ax^2+bx+c \\
+0&\ge ax^2+bx+c
+\end{aligned}
+$$
+
+You can solve quadratic inequalities using algebraic methods or graphs 
+
+### Example 3 
+
+Solve $x^2-4x-4<0$ algebraically 
+
+**Step 1** 
+: First, write and solve the equation obtained by replacing $<$ with $=$ 
+
+\vspace{4em} 
+
+* The numbers _______ are the *critical values* of the original inequality. 
+* Plot them on a number line, using _______ dots. 
+* The critical values divide the number line into three intervals. Test an $x$-value in each to determine whether it satisfies the inequality. 
+
+```{r}
+number_line(-4,7)
+```
+
+### Example 4 
+
+Solve $3x^2-x-5 \ge 0$ by graphing 
+
+* The solution consists of the $x$-values for which the graph $y=3x^2-x-5$ lies on or above the $x$-axis. 
+* Find the $x$-intercepts, sketch the parabola. 
+
+\vspace{10em} 
+
+### Example 5 
+
+An archaeologist is roping off a rectangular region of land to dig for artifacts. The region must have a perimeter of 440 feet and an area of at least 8000 square feet. Describe the possible lengths of the archaeological site. 
+
+\vspace{10em}

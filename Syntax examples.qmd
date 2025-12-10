@@ -1,0 +1,80 @@
+---
+title: "Syntax Examples"
+---
+
+---------------------------------------------------------
+OBJECTIVES CALLOUT 
+
+::: {.callout-tip icon="false"}
+## Objectives  
+
+* What we're doing this section
+
+::: 
+
+---------------------------------------------------------
+
+COLORED TEXT: 
+
+$\color{red}{\text{Group like terms}}$ 
+
+---------------------------------------------------------
+
+MULTI COLUMN WITH TEXT 
+
+:::: {layout="[0.5,-.1, 0.5]" fig-pos="H"}
+:::{#firstcol}
+Text here
+
+:::
+:::{#secondcol}
+Text here 
+
+:::
+::::
+
+----------------------------------------------------------
+
+MULTI COLUMN PROBLEM LAYOUT
+
+::: {layout-ncol=3}
+:::{#col1}
+a. Problem 1
+:::
+:::{#col2}
+b. Problem 2
+:::
+:::{#col3}
+c. Problem 3
+:::
+:::
+
+---------------------------------------------------------
+
+FIGURE CODE BLOCK HEADERS 
+
+```{r}
+#| label: fig-fig#
+#| echo: false
+#| fig-cap: $y=ax^2+bx+c, a>0$
+#| out.width: "80%"
+#| fig-pos: "H"
+```
+
+----------------------------------------------------------
+
+TABLES 
+
+::: {#tbl-tbl6 tbl-pos="h"}
+```{=latex}
+\begin{tabular}{l | l | l | l}
+\textbf{Year} & \textbf{Total Number of Deaths} & \textbf{Year} & \textbf{Total Number of Deaths}\\
+\hline
+2000 & 231 & 2007 & 712 \\
+2001 & 21,357 & 2008 & 88,011 \\
+ & & \textbf{Total} & \textbf{832,856}
+\end{tabular}
+```
+
+Total number of deaths worldwide as a result of earthquakes from 2000-2012
+:::

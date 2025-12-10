@@ -1,0 +1,112 @@
+---
+title: "2.1 - Transformations of Quadratic Functions"
+format:
+  pdf:
+    titlepage: false
+---
+
+{{< include preamble.qmd >}}
+
+::: {.callout-tip icon="false"}
+## Objectives  
+In this section you will...  
+
+* Describe transformations of quadratic functions 
+* Write transformations of quadratic functions
+
+:::
+
+## Describing Transformations of Quadratic Functions 
+::: {.callout-tip icon="false"}
+### Definition - Vertex Form for a Quadratic Function  
+
+* In Algebra I, you may have encountered **standard form** for a quadratic function 
+
+$$f(x)=ax^2 + bx + c$$ 
+
+* **Vertex form** of a quadratic function is written by applying transformations to the parent function $f(x)=x^2$ 
+
+$$f(x)=\mathcolor{red}{a}(x-\mathcolor{blue}{h})^2+\mathcolor{green}{k}$$ 
+
+* $\mathcolor{red}{a}$ gives vertical stretches, shrinks, and reflections 
+* $\mathcolor{blue}{h}$ gives horizontal translations 
+* $\mathcolor{green}{k}$ gives vertical translations 
+* The **vertex** of a parabola is located at $(h,k)$ 
+    * The vertex is the *lowest* (parabola opens up) or *highest* (parabola opens down) point of the graph. 
+::: 
+
+### Graph of a parabola 
+
+```{r}
+#| label: fig-fig1
+#| fig-cap: Parent Function - $f(x)=x^2$
+#| echo: false
+#| out.width: "80%"
+#| fig-pos: "H"
+plot_function(function(x) x^2, xlim = c(-2, 2))
+
+```
+
+### Changing $h, k$ and $a$ 
+
+::: {layout="[[1,1], [1,1]]" fig-subcap=false}
+```{r}
+#| label: fig-fig2
+#| fig-cap: Changing $h$
+#| echo: false
+#| out.width: "90%"
+#| fig-pos: "H"
+
+blank_axes(xlim=c(-4,4),ylim=c(-1,5))
+```
+
+```{r}
+#| label: fig-fig3
+#| fig-cap: Changing $k$
+#| echo: false
+#| out.width: "90%"
+#| fig-pos: "H"
+
+blank_axes(xlim=c(-4,4),ylim=c(-4,4))
+```
+
+```{r}
+#| label: fig-fig4
+#| fig-cap: Changing $a$ - stretch/shrink
+#| echo: false
+#| out.width: "90%"
+#| fig-pos: "H"
+
+blank_axes(xlim=c(-4,4),ylim=c(-1,5))
+```
+
+```{r}
+#| label: fig-fig5
+#| fig-cap: Changing $a$ - reflection
+#| echo: false
+#| out.width: "90%"
+#| fig-pos: "H"
+
+blank_axes(xlim=c(-4,4),ylim=c(-4,4))
+```
+:::
+
+### Example 1 
+* Describe the transformation of $f(x)=x^2$ represented by: 
+
+
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l l l}
+$b(x) = (x+4)^2 - 1$ & $c(x) = (x-3)^2$ & $d(x) = (x-2)^2 - 2$ \\[5em]
+$e(x) = -\tfrac{1}{2}x^2$ & $f(x) = (2x)^2 + 1$ & $g(x) = 3(x-1)^2$ \\[5em]
+\end{tabular*}
+
+## Writing transformations of quadratic functions 
+### Example 2 
+Let the graph of $g(x)$ be a vertical stretch by a factor of 2 and a reflection in the $x$-axis, followed by a translation 3 unit down of the graph of $f(x)=x^2$. Write a rule for $g$ and identify the vertex. 
+
+`r spacer(5)` 
+
+### Example 3 
+Let the graph of $g$ be a translation 3 units right and 2 units up, followed by a reflection in the $y$-axis of the graph of $f(x)=x^2-5x$. Write a rule for $g$. 
+
+`r spacer(5)`

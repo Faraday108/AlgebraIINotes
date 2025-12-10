@@ -1,0 +1,227 @@
+---
+title: "2.2 - Characteristics of Quadratic Functions"
+---
+
+{{< include preamble.qmd >}}
+
+::: {.callout-tip icon="false"}
+## Objectives  
+In this section you will...  
+
+* Use properties of parabolas to graph quadratic equations 
+* Identify characteristics of quadratic functions and their graphs 
+* Use characteristics of quadratic functions to solve real-life problems 
+
+::: 
+
+## Relating Vertex Form and Standard Form 
+
+* In vertex form, we nicely know what $a$, $h$, and $k$ do 
+* But what do $a$, $b$, and $c$ do in standard form? 
+
+$\color{red}{\text{Vertex Form}}$ 
+
+$\text{\color{red} Expand } {\color{red}{(x-h)^2}}$ 
+
+$\color{red}{\text{Distributive Property}}$ 
+
+$\color{red}{\text{Group like terms}}$ 
+
+`r spacer(1)` 
+
+Relating the above to standard form $f(x)=ax^2+bx+c$ we can conclude: 
+
+* $a=\blanker{3cm}$
+* $b=\blanker{3cm}$
+    * Solve for $h$ to obtain: $\blanker{3cm}$
+* $c=\blanker{3cm}$
+
+## Using symmetry to graph a quadratic function 
+
+* Recall an *axis of symmetry* (AoS) divides a figure into mirror images. 
+* For a quadratic function, this happens at the vertex  
+* So the equation of the AoS is $x=h$
+
+:::: {layout="[0.5,-.1, 0.5]" fig-pos="H"}
+:::{#firstcol}
+### Example 1 
+Graph $f(x)=-2(x+3)^2+4$. Label the vertex and axis of symmetry 
+\par
+
+**Step 1** Identify the constants 
+
+* $a=\blank$ 
+* $h=\blank$ 
+* $k=\blank$ 
+
+**Step 2** Plot the vertex $(h,k)$ and draw the axis of symmetry $x=\blank$ 
+\par
+
+**Step 3** Evaluate the function for two values of $x$ 
+
+`r spacer(3)` 
+
+**Step 4** Draw a parabola through the plotted points
+:::
+
+:::{#secondcol}
+```{r}
+#| label: fig-fig3
+#| echo: false
+#| out.width: "130%"
+#| fig-pos: "H"
+
+blank_axes(xlim=c(-6,2),ylim=c(-6,6))
+```
+:::
+::::
+
+
+## Properties of Quadratic Function in Standard Form 
+::: {.callout-tip icon="false"}
+## Properties of graph of $f(x)=ax^2+bx+c$ 
+:::: {layout="[0.5, 0.5]" fig-pos="H"}
+:::{#col1}
+```{r}
+#| label: fig-fig4
+#| echo: false
+#| fig-cap: $y=ax^2+bx+c, a>0$
+#| out.width: "80%"
+#| fig-pos: "H"
+plot_function(function(x) (x+2)^2-1, xlim = c(-5, 1)) + 
+    geom_vline(xintercept=-2, color="red")
+
+```
+:::
+
+:::{#col2}
+```{r}
+#| echo: false
+#| label: fig-fig5
+#| fig-cap: $y=ax^2+bx+c, a<0$
+#| out.width: "80%"
+#| fig-pos: "H"
+plot_function(function(x) -(x+2)^2+1, xlim = c(-5, 1)) + 
+    geom_vline(xintercept=-2, color="red")
+
+```
+:::
+::::
+
+* The parabola open up when $a>0$ and opens down when $a<0$ 
+* The graph is narrower than the graph of $f(x)=x^2$ when $|a|>1$ and wider when $|a|<1$ 
+* The axis of symmetry is $x=-\frac{b}{2a}$ and the vertex is $\left(-\frac{b}{2a}, f\left(-\frac{b}{2a}\right)\right)$ 
+* The $y$-intercept is $c$ so the point $(0,c)$ is on the parabola
+
+:::
+
+## Maximum and Minimum Values 
+* Because the vertex is the highest of lowest point on a parabola, it's $y$-coordinate is the *maximum or minimum* value of the function. 
+* The vertex lies on the axis of symmetry, so the function is *increasing* on one side and *decreasing* on the other side 
+
+::: {.callout-tip icon="false"}
+## Minimum and maximum values 
+:::: {layout="[0.5, 0.5]" fig-pos="H"}
+:::{#col1}
+```{r}
+#| label: fig-fig6
+#| echo: false
+#| fig-cap: $a>0$
+#| fig-pos: "H"
+plot_function(function(x) (x-2)^2+1, xlim = c(-1, 5)) + 
+    geom_vline(xintercept=2, color="red")
+
+```
+
+* Minimum value: $f\left(\frac{-b}{2a}\right)$
+* Range: $y\ge f\left(\frac{-b}{2a}\right)$
+* Decreasing when $x< -\frac{b}{2a}$
+* Increasing when $x> -\frac{b}{2a}$
+:::
+
+:::{#col2}
+```{r}
+#| echo: false
+#| label: fig-fig7
+#| fig-cap: $a<0$
+#| fig-pos: "H"
+plot_function(function(x) -(x-2)^2+3, xlim = c(-1, 5)) + 
+    geom_vline(xintercept=2, color="red")
+
+```
+
+* Maximum value: $f\left(\frac{-b}{2a}\right)$
+* Range: $y\le f\left(\frac{-b}{2a}\right)$
+* Increasing when $x< -\frac{b}{2a}$
+* Decreasing when $x> -\frac{b}{2a}$
+
+:::
+::::
+:::
+
+### Example 2 
+Find the maximum or minimum value of $f(x)=\frac{1}{2}x^2-2x-1$. Find the domain and range, and when the function is increasing and decreasing. 
+
+`r spacer(6)` 
+
+## Graphing Quadratic Functions using $x$-intercepts 
+When the graph of a quadratic function has at least one $x$-intercept the function can be written in **intercept form** $f(x)=a(x-p)(x-q)$ where $a\ne0$. 
+
+::: {.callout-tip icon="false"}
+## Properties of the graph of $f(x)=a(x-p)(x-q)$ 
+:::: {layout="[0.5, 0.5]" fig-pos="H"}
+:::{#col1}
+
+* Because $f(p)=0$ and $f(q)=0$, $p$ and $q$ are the $x$-intercepts of the graph of the function 
+* The axis of symmetry is halfway between $(p,0)$ and $(q,0)$. So the axis of symmetry is $x=\frac{p+q}{2}$ 
+* The parabola opens up when $a>0$ and opens down when $a<0$ 
+
+:::
+:::{#col2}
+```{r}
+#| echo: false
+#| label: fig-fig8
+#| fig-cap: $y=a(x-p)(x-q)$
+#| fig-pos: "H"
+plot_function(function(x) (x-3)^2-3, xlim = c(0, 6)) + 
+    geom_vline(xintercept=3, color="red")
+
+```
+:::
+::::
+:::
+
+:::: {layout="[0.5,-.1, 0.5]" fig-pos="H"}
+:::{#firstcol}
+### Example 3 
+Graph $f(x)=-2(x+3)(x-1)$. Label the $x$-intercepts, vertex, and axis of symmetry 
+\par
+
+**Step 1** Identify $x$-intercepts
+
+* $p=\blank$ 
+* $q=\blank$ 
+
+**Step 2** Find the coordinates of the vertex. 
+
+* $x=\frac{p+q}{2}=$
+
+* $f(\blank)=$
+
+So the axis of symmetry is $\blank$ and the vertex is $\blank$. 
+\par
+
+**Step 3** Draw a parabola through the vertex and the points where the $x$-intercepts occur.  
+:::
+
+:::{#secondcol}
+```{r}
+#| label: fig-fig9
+#| echo: false
+#| out.width: "130%"
+#| fig-pos: "H"
+
+blank_axes(xlim=c(-5,3),ylim=c(-2,9))
+```
+:::
+::::

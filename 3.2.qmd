@@ -1,0 +1,203 @@
+---
+title: "3.2 - Complex Numbers"
+format: pdf
+---
+
+{{< include preamble.qmd >}}
+
+::: {.callout-tip icon="false"}
+## Objectives  
+
+* Understand the imaginary unit *i* and perform operations with complex numbers
+
+::: 
+
+## Finding square roots of negative numbers 
+
+:::: {layout="[0.5,-.1, 0.5]" fig-pos="H"}
+:::{#firstcol}
+**Example 1**: Solve $x^2=36$
+
+\vspace{3em}
+
+:::
+:::{#secondcol}
+**Example 2**: Solve $x^2 = -9$
+
+\vspace{3em}
+:::
+::::
+
+* In Example 2 above, this is where the *real* number system runs out of answers 
+* Mathematicians don't like dead ends, so they invented a new number, *i*, defined as the solution of $x^2 = -1$
+    * Note the history is significantly more complicated, check out "An Imaginary Tale" by Paul J. Nahin if you're curious. 
+
+::: {.callout-note icon="false"}
+## Definition - The Imaginary Unit *i*
+
+$i=\sqrt{-1} \text{ and } i^2=-1$
+
+\vspace{1em}
+
+\begin{tabular}{@{}p{0.45\linewidth}@{\hspace{1em}}p{0.5\linewidth}@{}}
+\textbf{Property} & \textbf{Example} \\
+1. If \textit{r} is a positive real number, then $\sqrt{-r}=\sqrt{-1}\sqrt{r}=i\sqrt{r}$ & $\sqrt{-3}=\sqrt{-1}\sqrt{3}=i\sqrt{3}$\\
+2. Given the first property, it follows that $(i\sqrt{r})^2=i^2\cdot r=-r$ & 
+$(i\sqrt{3})^2=i^2\cdot 3 = -1 \cdot 3=-3$ \\
+\end{tabular}
+
+:::
+
+\newpage
+
+## Example 3 
+Find the square root of each number: 
+
+:::: {layout="[0.5,-.1, 0.5,-.1,0.5]" fig-pos="H"}
+:::{#firstcol}
+a. $\sqrt{-25}$
+
+:::
+:::{#secondcol}
+b. $\sqrt{-72}$
+
+:::
+:::{#thirdcol}
+c. $-5\sqrt{-9}$
+
+:::
+::::
+
+\vspace{3em}
+
+## Complex Numbers 
+
+* The following shows standard form of a complex number: 
+
+![Complex number - standard form](images\3_2_complex_number.png){width=40%}
+
+* How different types of complex numbers are related: 
+
+![Complex number diagram](images\3_2_complex_number_diagram.png){width=8cm}
+
+## Operations with Complex Numbers 
+
+::: {.callout-note icon="false"}
+### Sum and Differences of Complex Numbers 
+To add or subtract two complex numbers, add or subtract their real parts and their imaginary parts separately. 
+
+\begin{tabular}{@{}p{0.45\linewidth}@{\hspace{1em}}p{0.5\linewidth}@{}}
+\textbf{Sum of complex numbers} & $(a+bi)+(c+di)=(a+c)+(b+d)i$ \\
+\textbf{Difference of complex numbers} & $(a+bi)-(c+di)=(a-c)+(b-d)i$ \\
+\end{tabular}
+
+:::
+
+### Example 4 
+Add or subtract. Write the answer in standard form: 
+
+:::: {layout="[0.5,-.1, 0.5]" fig-pos="H"}
+:::{#firstcol}
+a. $(8-i)+(5+4i$
+
+:::
+:::{#secondcol}
+b. $(7-6i)-(3-6i)$
+
+:::
+::::
+
+\vspace{3em}
+
+## Multiplying Complex Numbers 
+
+* Use the distributive property (FOIL) 
+
+### Example 5
+Multiply. Write the answer in standard form: 
+
+:::: {layout="[0.5,-.1, 0.5,-.1,0.5]" fig-pos="H"}
+:::{#firstcol}
+a. $4i(-6+i)$
+
+:::
+:::{#secondcol}
+b. $(9-2i)(-4+7i)$
+
+:::
+::::
+
+\newpage
+
+::: {.callout-note icon="false"}
+### Definition - Complex Conjugate 
+
+Pairs of complex numbers of the form $a+bi$ and $a-bi$, where $b\ne0$, are called **complex conjugates**
+
+Consider the product of complex conjugates: 
+
+$$
+\begin{aligned}
+(a+bi)(a-bi)&=a^2-(ab)i+(ab)i-b^2i^2 \\
+&=a^2-b^2(-1) \\
+&=a^2+b^2
+\end{aligned}
+$$
+
+Because $a$ and $b$ are real numbers, $a^2+b^2$ is a real number. So the product of complex conjugates is a real number. 
+
+:::
+
+### Example 6
+Multiply $5+2i$ by its complex conjugate 
+
+:::: {layout="[0.5,-.1, 0.5]" fig-pos="H"}
+:::{#firstcol}
+**Method 1** 
+: Use the FOIL method 
+
+:::
+:::{#secondcol}
+**Method 2** 
+: Use the pattern $(a+bi)(a-bi)=a^2+b^2$ 
+
+:::
+::::
+
+\vspace{3em}
+
+### Example 7 - Modeling Real Life 
+Electrical circuit components, such as resistors, inductors, and capacitors, all oppose the flow of current. This opposition is called *resistance* for resistors and *reactance* for inductors and capacitors. Each of these quantities is measured in ohms ($\Omega$, uppercase Greek letter omega). 
+
+![Component Impedance](images\3_2_resistance_reactance_table.png){width=50%}
+
+The table shows the relationship between a component's resistance or reactance and its contribution to impedance. A *series circuit* is also shown with the resistance or reactance of each component labeled. The impedance for a series circuit is the sum of the impedances for the individual components. Find the impedance of the series circuit. 
+
+![](images\3_2_impedance_example.png){width=50%}
+
+\vspace{3em}
+
+## Complex Solutions and Zeros 
+
+### Example 8
+Complete the following: 
+
+:::: {layout="[0.5,-.1, 0.5, -.1, 0.5]" fig-pos="H"}
+:::{#firstcol}
+
+a. Solve: $x^2+4=0$ 
+
+:::
+:::{#secondcol}
+
+b. Solve: $2x^2-11=-47$
+
+:::
+:::{#thirdcol}
+
+b. Find the zeros: $f(x)=4x^2+20$
+
+:::
+::::
+
+\vspace{5em}

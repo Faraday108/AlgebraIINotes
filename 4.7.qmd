@@ -1,0 +1,46 @@
+---
+title: "4.7 - Transformations of Polynomial Functions"
+---
+
+{{< include preamble.qmd >}}
+
+## Describing Transformation of Polynomial Functions 
+
+* Transformations of polynomials can be described the same way as transformations of linear, absolute value, and quadratic functions. 
+
+
+```{=latex}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{p{6cm}|p{3cm}|p{4cm}}
+\textbf{Transformation} & $f(x)$ \textbf{Notation} & \textbf{Examples} \\
+\hline
+\makecell*[l]{\textbf{Horizontal Translation} \\ Graph shifts left or right} & $f(x-h)$ & \makecell[l]{$g(x)=(x-5)^4$ \\ $g(x)=(x+2)^4$} \\
+\hline
+\makecell*[l]{\textbf{Vertical Translation} \\ Graph shifts up or down} & $f(x)+k$ & \makecell[l]{$g(x)=x^4+1$ \\ $g(x)=x^4-4$} \\
+\hline
+\makecell*[l]{\textbf{Reflection} \\ Graph flips over a line} & \makecell[l]{$f(-x)$ \\ $-f(x)$} & \makecell[l]{$g(x)=(-x)^4=x^4$ \\ $g(x)=-x^4$} \\
+\hline
+\makecell*[{{p{6cm}}}]{\textbf{Horizontal Stretch or Shrink} \\ Graph stretches away from or shrinks toward $y$-axis by a factor of $\frac{1}{a}$} & $f(ax)$ & \makecell[l]{$g(x)=(2x)^4$ \\ $g(x)=\left(\frac{1}{2}x\right)^4$} \\
+\hline
+\makecell*[{{p{6cm}}}]{\textbf{Vertical Stretch or Shrink} \\ Graph stretches away from or shrinks toward $x$-axis by a factor of $a$} & $a\cdot f(x)$ & \makecell[l]{$g(x)=8x^4$ \\ $g(x)=\frac{1}{4}x^4$} \\
+\end{tabular}
+```
+
+* The added difficulty of transforming a polynomial is that the functions can be longer with more instances of variables. 
+
+\newpage
+
+## Example 
+For the following, write a rule for $g$ that represents the indicated transformations of the graph of $f$. 
+
+::: {layout-ncol=3}
+:::{#col1}
+a. $f(x)=x^4+3x-1$; vertical stretch by a factor of 4, followed by a translation 6 units right. 
+:::
+:::{#col2}
+b. $f(x)=5x^5-x^4+2x^2+1$; horizontal shrink by factor of $\frac{1}{2}$ and a translation 1 units up, followed by a reflection in the $x$-axis
+:::
+:::{#col3}
+c. $f(x)=-2x^3+x^2-10$; reflection in the $y$-axis and a vertical stretch by a factor of 5, followed by a translation 3 units down. 
+:::
+:::

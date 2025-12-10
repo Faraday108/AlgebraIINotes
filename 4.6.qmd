@@ -1,0 +1,61 @@
+---
+title: "4.6 - The Fundamental Theorem of Algebra"
+---
+
+{{< include preamble.qmd >}}
+
+* The grandly titled "Fundamental Theorem of Algebra" comes from a simple idea 
+* To discover what it refers to, explore the following table: 
+
+\vspace{1em}
+
+\begin{tabular}{c|c|c|c}
+\textbf{Equation} & \textbf{Degree} & \textbf{Solution(s)} & \textbf{Number of Solutions} \\
+\hline
+$2x-1=0$ & 1 & $\frac{1}{2}$ & 1 \\
+$x^2-2=0$ & 2 & $\pm\sqrt2$ & 2 \\
+$x^3-8$ & 3 & $2,-1\pm i\sqrt3$ & 3 \\
+$x^3 +x^2-x-1$ & 3 & $-1,-1,1$ & 3 \\
+\end{tabular}
+
+\vspace{1em}
+
+* Note the relationship between the degree and the number of solutions. *They are the same!* 
+* This was first proven by German mathematician Carl Friedrich Gauss (1777-1855) 
+
+:::{.callout-note icon="false"} 
+### The Fundamental Theorem of Algebra 
+
+\begin{tabularx}{\textwidth}{m{2cm} X}
+\textbf{Theorem} & If $f(x)$ is a polynomial with degree $n$ where $n>0$, then the equation $f(x)=0$ has at least one solution in the set of complex numbers. \\
+\textbf{Corollary} & If $f(x)$ is a polynomial of degree $n$ where $n>0$, then the equation $f(x)=0$ has exactly $n$ solutions provided each solution repeated twice is counted as two solutions, each solution repeated three times is counted as three solutions, and so on. \newline
+This also means that an $n$th degree polynomial function $f$ has exactly $n$ zeros. \\
+\end{tabularx}
+
+:::
+
+### Example - Finding solutions of a polynomial 
+How many solutions does $x^4+x^3+8x+8$ have? Find all the solutions. 
+
+\pagebreak
+
+### Example - Finding the zeros of a polynomial function 
+Find all the zeros of $f(x)=x^5+x^3-2x^2-12x-8$
+
+\vspace{10em}
+
+## Example - Using zeros to write a polynomial function 
+Write a polynomial function of least degree that has rational coefficients, a leading coefficient of 1, and zeros 2 and $3+i$ 
+
+\vspace{10em}
+
+### Example - Modeling real life 
+A tachometer measures the speed (in revolutions per minute, or RPMs) at which an engine shaft turns. For a certain boat, the speed $x$ (in hundreds of RPMs) of the engine shaft and the speed $s$ (in miles per hour) of the boat are modeled by 
+
+$$
+s(x)=0.00547x^3-0.225x^2+3.62x-11.0
+$$
+
+What is the tachometer reading when the boat travels 15 miles per hour? 
+
+\vspace{5em}

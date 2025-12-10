@@ -1,0 +1,10 @@
+---
+title: "Chapter 2 Introduction"
+---
+
+**Sections:**  
+
+* 2.1 Transformations of Quadratic Functions 
+* 2.2 Characteristics of Quadratic Functions 
+* 2.3 Focus of a Parabola (Optional) 
+* 2.4 Modeling with Quadratic Functions  

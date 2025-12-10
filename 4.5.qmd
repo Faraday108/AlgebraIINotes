@@ -1,0 +1,131 @@
+---
+title: "4.5 Solving Polynomial Equations"
+---
+
+{{< include preamble.qmd >}}
+
+## Finding Solutions and zeros 
+
+* You have used the zero-product property and factoring to solve quadratic equations. 
+* This can be extended to solve some higher-degree polynomial equations 
+
+### Example - Solving by factoring
+
+Solve $2x^3-12x^2+18x=0$ 
+
+\vspace{8em}
+
+## Properties of repeated roots 
+
+* In the prior example, the factor $x-3$ appears more than once. 
+* Creates a **repeated solution** of $x=3$. 
+
+```{r}
+#| fig-width: 3
+#| fig-height: 2
+plot_function(function (x) 2*x^3-12*x^2+18*x, xlim=c(-2,6), ylim=c(-6,12)) + 
+    geom_point(data=data.frame(x=3,y=0),aes(x=x,y=y), size=2, color="red") + 
+    annotate("text", x=3,y=-1.5,label="(3,0)")
+```
+
+Examining the graph, what does the function do at: 
+
+* $x=0$: 
+* $x=3$: 
+
+In general: 
+
+::: {.callout-note icon="false"}
+## Repeated Solutions  
+
+* When factor $x-k$ of $f(x)$ is repeated an odd number of times, the graph of $f$ *crosses* the $x$-axis at $x=k$. 
+* When factor $x-k$ of $f(x)$ is repeated an even number of times, the graph of $f$ *touches* the $x$-axis at $x=k$. 
+
+::: 
+
+### Example 2 - Finding zeros of a polynomial function 
+
+Find the zeros of $f(x)=-2x^4+16x^2-32$. Sketch a graph of the function. 
+
+```{r}
+#| fig-width: 3
+#| fig-height: 2
+blank_axes(xlim=c(-5,5),
+           ylim=c(5,-40),
+           x_breaks = -5:5, 
+           y_breaks = (1:-8)*5) + 
+    coord_cartesian(ylim=c(5,-40))
+    
+```
+
+## The Rational Root Theorem 
+
+* What do we do when factoring doesn't work? 
+* The Rational Root Theorem tells us what *possible* factors to look for
+* To find which ones work, we need to test 
+    * A graph can help narrow down which ones to test 
+
+::: {.callout-note icon="false"}
+## The Rational Root Theorem
+If $f(x)=a_nx^n+\cdots+a_1x+a_0$ has *integer* coefficients, then every rational solution of $f(x)=0$ has the following form: 
+
+$$
+\frac{p}{q}=\frac{\text{factor of leading constant term } a_0}{\text{factor of leading coefficient } a_n}
+$$
+::: 
+
+### Example 3 - Using the Rational Root Theorem 
+
+Find all real solutions of $x^3-8x^2+11x+20=0$ 
+
+The polynomial is not easily factorible, but has integer coefficients. 
+
+**Step 1**
+: List all possible rational solutions 
+
+\vspace{4em}
+
+**Step 2** 
+: Test possible solutions using synthetic division. Could also use direct substitution, but synthetic division helps identify other factors. 
+
+\vspace{8em}
+
+**Step 3** 
+: Factor completely 
+
+\vspace{4em}
+
+### Example 4 - Finding zeros of polynomial function 
+
+Find all the real zeros of $f(x)=10x^4-11x^3-42x^2+7x+12$ 
+
+\vspace{12em}
+
+## Two Conjugate Theorems 
+
+You may have noticed that the irrational zeros in Example 4 were *conjugates* of the form $a+\sqrt b$ and $a-\sqrt b$. This holds for *all* irrational zeros. 
+
+::: {.callout-note icon="false"}
+## Irrational Conjugates Theorem 
+
+Let $f$ be a polynomial function with rational coefficients, and let $a$ and $b$ be rational numbers such that $\sqrt b$ is irrational. 
+If $a+\sqrt b$ is a zero of $f$, then $a-\sqrt b$ is also a zero of $f$. 
+
+::: 
+
+In section 4.6, this is extended to the **complex conjugates theorem**. The irrational conjugates theorem doesn't say that $b$ needs to be positive, thus we can end up with complex numbers. 
+
+::: {.callout-note icon="false"}
+## Complex Conjugates Theorem 
+
+If $f$ is a polynomial function with real coefficients, and $a+bi$ is an imaginary zero of $f$, then $a-bi$ is also a zero of $f$. 
+
+::: 
+
+The big takeaway from these two conjugate theorems is that the rational solutions of a polynomial with integer coefficients can come in any number of solutions, but irrational and complex always come in pairs. 
+
+### Example 5 - Using zeros to write a polynomial function 
+
+Write a polynomial function $f$ of least degree that has rational coefficients, a leading coefficient of 1, and the zeros 3 and $2+\sqrt 5$
+
+\vspace{8em}

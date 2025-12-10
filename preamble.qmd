@@ -1,0 +1,4 @@
+```{r setup, echo=FALSE}
+#| include: false
+#| file: book_functions.R
+```

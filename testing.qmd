@@ -1,0 +1,21 @@
+---
+title: "testing"
+format: pdf
+header-includes:
+  - \usepackage{makecell}
+---
+
+::: {.callout-tip}
+## Forms of Quadratic Equations
+
+::: {=latex}
+\begin{tabular}{@{}p{0.45\linewidth}@{\hspace{1em}}p{0.5\linewidth}@{}}
+Given a point and the vertex $(h,k)$ & 
+\makecell[l]{\textbf{Vertex Form:} \\ $y = a(x-h)^2 + k$} \\
+Given a point and the $x$-intercepts $p,q$ & 
+\makecell[l]{\textbf{Intercept Form:} \\ $y = a(x-p)(x-q)$} \\
+Given three points & 
+\makecell[l]{Write and solve a system of 3 \\ equations in 3 variables} \\
+\end{tabular}
+:::
+:::

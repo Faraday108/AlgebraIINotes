@@ -1,0 +1,15 @@
+{
+  "hash": "15a5ff9b0d5f19ee45731628251e3d77",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"4.1 - Graphing Polynomials\"\n---\n\n\n\n\n\n\n\n\n\n\n\n## Polynomial Functions \n\n* A **monomial** is a number, a variable, or the product of a number and one or more variables with **whole number** exponents. \n* Examples: \n\n\\vspace{3em}\n\n* A **polynomial** is a monomial or a sum of monomials. \n* Examples: \n\n\\vspace{3em}\n\n$$\n\\textcolor{red}{x^2}\n$$\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

@@ -1,0 +1,136 @@
+---
+title: "1.4 - Solving Linear Systems"
+---
+
+{{< include preamble.qmd >}}
+
+::: {.callout-tip icon="false"}
+## Objectives  
+In this section you will...  
+
+* Visualize solutions of systems of linear equations in three variables  
+* Solve systems of linear equations in three variables  
+
+:::
+
+## Visualizing Solutions of Systems
+::: {.callout-note icon="false"}
+## *Definition*: **Linear equation in three variables**
+
+A linear equation in three variables $x$, $y$, and $z$ is an equation of the form: 
+
+$ax+by+cz=d$
+
+Where $a$, $b$, and $z$ are not all zero. 
+:::
+
+Here is an example of a system of three linear equations in three variables: 
+
+$$
+\begin{aligned}
+3x+4y-8z=-3\\
+x+y+5z=-12\\
+4x-2y+z=10\\
+\end{aligned}
+$$ {#eq-system_example}
+
+* A system of *two* linear equations in *two* variables has a solution of $\blanker{3cm}$
+* A system of *three* linear equations as in @eq-system_example has a solution of $\blanker{3cm}$
+    * This is a *point in 3D space*
+* The graph of a linear equation in three variables is a $\blanker{3cm}$
+* The graphs of three such equations that form a system are three planes whose intersection determines the number of solutions of the system. 
+
+::: {layout="[[1,1], [1]]" fig-subcap=false}
+![Unique Solution](figures\planes_unique.png){#fig-unique}
+
+![Infinite Solutions](figures\planes_infinite.png){#fig-infinite}
+
+![No Solutions](figures\planes_none.png){#fig-none}
+:::
+
+\newpage
+
+## Solving Systems of Equations Algebraically  
+
+::: {.callout-tip icon="false"}
+### Solving a Three-Variable System
+**Step 1**  
+: Rewrite the linear system in three variables as a linear system in two variables by using the substitution or elimination method  
+
+**Step 2**  
+: Solve the new linear system for both of its variables  
+
+**Step 3**  
+: Substitute the values found in Step 2 into one of the original equations and solve for the remaining variable. 
+
+When you obtain a false equation, such as $0=1$, in *any* of the steps, the system has *no solution*  
+When you obtain an identity such as $0=0$ , the system has *infinitely many solutions*. 
+:::
+
+### Example 1: Solving a three-variable System (One Solution)  
+
+$$
+\begin{aligned}
+4x+2y+3z&=12 &\textcolor{red}{\text{Equation 1}}\\
+2x-3y+5z&=-7 &\textcolor{red}{\text{Equation 2}}\\
+6x-y+4z&=-3 &\textcolor{red}{\text{Equation 3}}
+\end{aligned}
+$$
+
+**Step 1** Rewrite the system as a linear system in *two* variables. 
+
+`r spacer(4)`
+
+**Step 2** Solve the new linear system for both of its variables
+
+`r spacer(4)`
+
+**Step 3** Substitute into original equation and solve for remaining unknown. 
+
+`r spacer(4)`
+
+### Example 2: Solving a three-variable System (No Solution)  
+
+$$
+\begin{aligned}
+x+y+z&=2 &\textcolor{red}{\text{Equation 1}}\\
+5x+5y+5z&=3 &\textcolor{red}{\text{Equation 2}}\\
+4x+y-3z&=-6 &\textcolor{red}{\text{Equation 3}}
+\end{aligned}
+$$
+
+**Step 1** Rewrite the system as a linear system in *two* variables. 
+
+`r spacer(4)`
+
+**Step 2** Solve the new linear system for both of its variables
+
+`r spacer(4)`
+
+**Step 3** Substitute into original equation and solve for remaining unknown. 
+
+`r spacer(4)`
+
+\newpage
+
+### Example 3: Solving a three-variable System (Infinite Solutions)  
+
+$$
+\begin{aligned}
+x-y+z&=-3 &\textcolor{red}{\text{Equation 1}}\\
+x-y-z&=-3 &\textcolor{red}{\text{Equation 2}}\\
+5x-5y+z&=-15 &\textcolor{red}{\text{Equation 3}}
+\end{aligned}
+$$
+
+**Step 1** Rewrite the system as a linear system in *two* variables. 
+
+`r spacer(4)`
+
+**Step 2** Solve the new linear system for both of its variables
+
+`r spacer(4)`
+
+**Step 3** Substitute into original equation and solve for remaining unknown. 
+
+`r spacer(4)`

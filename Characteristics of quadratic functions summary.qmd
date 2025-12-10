@@ -1,0 +1,36 @@
+---
+title: "Characteristics of Quadratic Functions: Summary"
+format: pdf
+include-in-header:
+  text: |
+    \usepackage{multicol}
+    \usepackage{makecell}
+    \usepackage{dsfont}
+---
+
+```{=latex}
+\renewcommand{\cellgape}{\Gape[4pt]} % center vertically
+\begin{tabular}{| c | c | c | c |}
+\hline
+& \textbf{Vertex Form} & \textbf{Standard Form} & \textbf{Intercept Form} \\[5pt]
+\hline\hline
+Form & $f(x)=a(x-h)^2+k$ & $f(x)=ax^2+bx+c$ & $f(x)=a(x-p)(x-q)$ \\[5pt]
+\hline
+Vertex & $(h,k)$ & $(-\frac{b}{2a},f\left(-\frac{b}{2a}\right))$ & $\left(\frac{p+q}{2},f\left(\frac{p+q}{2}\right)\right)$ \\[5pt]
+\hline
+Axis of Symmetry & $x=h$ & $x=-\frac{b}{2a}$ & $x=\frac{p+q}{2}$ \\[5pt]
+\hline
+Concavity & \multicolumn{3}{c|}{Concave up if $a>0$, Concave down if $a<0$} \\[5pt]
+\hline
+$y$-intercepts & $f(0)$ & $c$ or $f(0)$ & $f(0)$ \\[5pt]
+\hline
+$x$-intercepts & & & $(p,0)$ \& $(q,0)$ \\[5pt]
+\hline 
+Domain & \multicolumn{3}{c|}{$(-\infty,\infty)$ or $\mathds{R}$} \\[5pt]
+\hline
+Range & \makecell{$(k,\infty)$ if $a>0$ \\ $(-\infty,k)$ if $a<0$} & 
+\makecell{$\left(f\left(-\frac{b}{2a}\right),\infty\right)$ if $a>0$ \\ $\left(-\infty,f\left(-\frac{b}{2a}\right)\right)$ if $a<0$} & 
+\makecell{$\left(f\left(\frac{p+q}{2}\right),\infty\right)$ if $a>0$ \\ $\left(-\infty,f\left(\frac{p+q}{2}\right)\right)$ if $a<0$} \\[15pt]
+\hline
+\end{tabular}
+```

@@ -1,0 +1,81 @@
+---
+title: "3.5 - Solving Nonlinear Systems"
+---
+
+{{< include preamble.qmd >}}
+
+::: {.callout-note icon="false"}
+## Systems of Nonlinear Equations  
+
+* Previously, you have solved *linear* equations by graphing, substitution, and elimination 
+* You can often use these same methods to solve a system of *nonlinear* equations 
+* A **system of nonlinear equations** has at least one equation that is nonlinear 
+
+::: 
+
+## Number of solutions 
+
+* Similar to linear systems, a nonlinear system has multiple possibilities for the number of solutions & varies depending on the system 
+* For example the system: 
+
+$$
+\begin{aligned}
+y&=\text{Quadratic} \\
+y&=\text{linear}
+\end{aligned}
+$$
+
+Can have 0, 1, or 2 solutions depending on how many times the equations intersect. 
+
+### Example 1: Solving with graphing 
+
+$$
+\begin{aligned}
+y&=x^2-2x-1 \\
+y&=-2x-1
+\end{aligned}
+$$
+
+```{r}
+#| label: fig-fig1
+#| echo: false
+#| out.width: "80%"
+#| fig-pos: "H"
+library(ggrepel)
+blank_axes(xlim=c(-3,3),ylim=c(-3,3),x_breaks=-3:3, y_breaks=-3:3, asp = "square")
+```
+
+### Example 2: Solving with substitution 
+
+$$
+\begin{aligned}
+x^2+x-y&=-1 \\
+x+y&=4
+\end{aligned}
+$$
+\vspace{8em}
+
+### Example 3: Solving with Elimination 
+
+$$
+\begin{aligned}
+2x^2-5x-y&=-2 \\
+x^2+2x+y&=0
+\end{aligned}
+$$
+
+\vspace{8em}
+\newpage
+
+### Example 4: Solving with Graphing II 
+
+* Sometimes when you have two sides of an equation, you can graph each side separately and find where they intersect. 
+* To solve $f(x)=g(x)$, graph $f(x)=y$ and $g(x)=y$ and see where the two graphs intersect. 
+
+$$
+\begin{aligned}
+3x^2+5x-1&=-x^2+2x+1
+\end{aligned}
+$$
+
+\vspace{8em}

@@ -1,0 +1,19 @@
+{
+  "hash": "185c825f5972c4424f2c7d6105076f12",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"4.6 - The Fundamental Theorem of Algebra\"\n---\n\n\n\n\n* The grandly titled \"Fundamental Theorem of Algebra\" comes from a simple idea \n* To discover what it refers to, explore the following table: \n\n\\vspace{1em}\n\n\\begin{tabular}{c|c|c|c}\n\\textbf{Equation} & \\textbf{Degree} & \\textbf{Solution(s)} & \\textbf{Number of Solutions} \\\\\n\\hline\n$2x-1=0$ & 1 & $\\frac{1}{2}$ & 1 \\\\\n$x^2-2=0$ & 2 & $\\pm\\sqrt2$ & 2 \\\\\n$x^3-8$ & 3 & $2,-1\\pm i\\sqrt3$ & 3 \\\\\n$x^3 +x^2-x-1$ & 3 & $-1,-1,1$ & 3 \\\\\n\\end{tabular}\n\n\\vspace{1em}\n\n* Note the relationship between the degree and the number of solutions. *They are the same!* \n* This was first proven by German mathematician Carl Friedrich Gauss (1777-1855) \n\n:::{.callout-note icon=\"false\"} \n### The Fundamental Theorem of Algebra \n\n\\begin{tabularx}{\\textwidth}{m{2cm} X}\n\\textbf{Theorem} & If $f(x)$ is a polynomial with degree $n$ where $n>0$, then the equation $f(x)=0$ has at least one solution in the set of complex numbers. \\\\\n\\textbf{Corollary} & If $f(x)$ is a polynomial of degree $n$ where $n>0$, then the equation $f(x)=0$ has exactly $n$ solutions provided each solution repeated twice is counted as two solutions, each solution repeated three times is counted as three solutions, and so on. \\newline\nThis also means that an $n$th degree polynomial function $f$ has exactly $n$ zeros. \\\\\n\\end{tabularx}\n\n:::\n\n### Example - Finding solutions of a polynomial \nHow many solutions does $x^4+x^3+8x+8$ have? Find all the solutions. \n\n\\pagebreak\n\n### Example - Finding the zeros of a polynomial function \nFind all the zeros of $f(x)=x^5+x^3-2x^2-12x-8$\n\n\\vspace{10em}\n\n## Example - Using zeros to write a polynomial function \nWrite a polynomial function of least degree that has rational coefficients, a leading coefficient of 1, and zeros 2 and $3+i$ \n\n\\vspace{10em}\n\n### Example - Modeling real life \nA tachometer measures the speed (in revolutions per minute, or RPMs) at which an engine shaft turns. For a certain boat, the speed $x$ (in hundreds of RPMs) of the engine shaft and the speed $s$ (in miles per hour) of the boat are modeled by \n\n$$\ns(x)=0.00547x^3-0.225x^2+3.62x-11.0\n$$\n\nWhat is the tachometer reading when the boat travels 15 miles per hour? \n\n\\vspace{5em}",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {
+      "knitr": [
+        "{\"type\":\"list\",\"attributes\":{},\"value\":[]}"
+      ]
+    },
+    "preserve": null,
+    "postProcess": false
+  }
+}

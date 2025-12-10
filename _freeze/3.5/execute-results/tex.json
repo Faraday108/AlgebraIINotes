@@ -1,0 +1,19 @@
+{
+  "hash": "01fe78accb67653d3fe8e568a8469374",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"3.5 - Solving Nonlinear Systems\"\n---\n\n\n\n\n\n\n\n\n\n\n\n::: {.callout-note icon=\"false\"}\n## Systems of Nonlinear Equations  \n\n* Previously, you have solved *linear* equations by graphing, substitution, and elimination \n* You can often use these same methods to solve a system of *nonlinear* equations \n* A **system of nonlinear equations** has at least one equation that is nonlinear \n\n::: \n\n## Number of solutions \n\n* Similar to linear systems, a nonlinear system has multiple possibilities for the number of solutions & varies depending on the system \n* For example the system: \n\n$$\n\\begin{aligned}\ny&=\\text{Quadratic} \\\\\ny&=\\text{linear}\n\\end{aligned}\n$$\n\nCan have 0, 1, or 2 solutions depending on how many times the equations intersect. \n\n### Example 1: Solving with graphing \n\n$$\n\\begin{aligned}\ny&=x^2-2x-1 \\\\\ny&=-2x-1\n\\end{aligned}\n$$\n\n\n\n\n\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](3.5_files/figure-pdf/fig-fig1-1.pdf){#fig-fig1 fig-pos='H' width=80%}\n:::\n:::\n\n\n\n\n\n\n\n\n### Example 2: Solving with substitution \n\n$$\n\\begin{aligned}\nx^2+x-y&=-1 \\\\\nx+y&=4\n\\end{aligned}\n$$\n\\vspace{8em}\n\n### Example 3: Solving with Elimination \n\n$$\n\\begin{aligned}\n2x^2-5x-y&=-2 \\\\\nx^2+2x+y&=0\n\\end{aligned}\n$$\n\n\\vspace{8em}\n\\newpage\n\n### Example 4: Solving with Graphing II \n\n* Sometimes when you have two sides of an equation, you can graph each side separately and find where they intersect. \n* To solve $f(x)=g(x)$, graph $f(x)=y$ and $g(x)=y$ and see where the two graphs intersect. \n\n$$\n\\begin{aligned}\n3x^2+5x-1&=-x^2+2x+1\n\\end{aligned}\n$$\n\n\\vspace{8em}",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {
+      "knitr": [
+        "{\"type\":\"list\",\"attributes\":{},\"value\":[]}"
+      ]
+    },
+    "preserve": null,
+    "postProcess": false
+  }
+}

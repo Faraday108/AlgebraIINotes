@@ -1,0 +1,155 @@
+---
+title: "4.4 - Factoring Polynomials"
+---
+
+{{< include preamble.qmd >}}
+
+* Previously, you factored quadratic polynomials. 
+* Polynomials of higher degree can also often be factored 
+    * A polynomial is said to be *factored completely* when it is written as a product of unfactorable polynomials with integer coefficients. 
+* Methods to examine: 
+    * Common monomial factor
+    * Sum or difference of cubes 
+    * Factoring by grouping 
+    * Factoring in quadratic form 
+
+## Common Monomial Factor 
+
+### Example 
+
+Factor each completely: 
+
+::: {layout-ncol=3}
+:::{#col1}
+a. $x^3-4x^2-5x$ 
+:::
+:::{#col2}
+b. $3y^5-48y^3$ 
+:::
+:::{#col3}
+c. $5z^4+30z^3+45z^2$ 
+:::
+:::
+
+\vspace{6em}
+
+## Factoring sum or difference of cubes 
+
+```{=latex}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{p{5cm}|p{2.5cm}|p{4cm}}
+\textbf{Transformation} & $\boldsymbol{f(x)}$\textbf{ Notation} & \textbf{Examples} \\
+\hline
+\makecell*[l]{\textbf{Horizontal Translation} \\ Graph shifts left or right} & $f(x-h)$ & \makecell[l]{$g(x)=(x-5)^4$ \\ $g(x)=(x+2)^4$} \\
+\hline
+\makecell*[l]{\textbf{Vertical Translation} \\ Graph shifts up or down} & $f(x)+k$ & \makecell[l]{$g(x)=x^4+1$ \\ $g(x)=x^4-4$} \\
+\hline
+\makecell*[l]{\textbf{Reflection} \\ Graph flips over a line} & \makecell[l]{$f(-x)$ \\ $-f(x)$} & \makecell[l]{$g(x)=(-x)^4=x^4$ \\ $g(x)=-x^4$} \\
+\hline
+\makecell*[{{p{5cm}}}]{\textbf{Horizontal Stretch or Shrink} \\ Graph stretches away from or shrinks toward $y$-axis by a factor of $\frac{1}{a}$} & $f(ax)$ & \makecell[l]{$g(x)=(2x)^4$ \\ $g(x)=\left(\frac{1}{2}x\right)^4$} \\
+\hline
+\makecell*[{{p{5cm}}}]{\textbf{Vertical Stretch or Shrink} \\ Graph stretches away from or shrinks toward $x$-axis by a factor of $a$} & $a\cdot f(x)$ & \makecell[l]{$g(x)=8x^4$ \\ $g(x)=\frac{1}{4}x^4$} \\
+\end{tabular}
+```
+
+### Example 
+
+Factor each completely: 
+
+::: {layout-ncol=2}
+:::{#col1}
+a. $x^3-125$ 
+:::
+:::{#col2}
+b. $16s^5+54s^2$ 
+:::
+:::
+
+\vspace{6em} 
+
+## Factoring by Grouping 
+
+For some polynomials, you can factor by grouping pairs of terms that have a common monomial factor. These will follow the pattern below: 
+
+$$
+\begin{aligned}
+ra+rb+sa+sb&={\color{red}{r}}({\color{blue}{a+b}})+{\color{red}{s}}({\color{blue}{a+b}}) \\
+&=({\color{red}{r+s}})({\color{blue}{a+b}})
+\end{aligned}
+$$
+
+### Example 
+
+Factor each completely: 
+
+::: {layout-ncol=2}
+:::{#col1}
+a. $z^3+5z^2-4z-20$ 
+:::
+:::{#col2}
+b. $3y^3+y^2+9y+3$ 
+:::
+:::
+
+\vspace{6em} 
+
+## Factoring using quadratic form 
+
+**Quadratic Form**: An expression of the form $au^2+bu+c$, where $u$ is an algebraic expression 
+
+### Example 
+
+Factor each completely: 
+
+::: {layout-ncol=2}
+:::{#col1}
+a. $16x^4-81$ 
+:::
+:::{#col2}
+b. $3p^8+15p^5+18p^2$ 
+:::
+:::
+
+\vspace{6em} 
+
+## The Factor Theorem 
+
+* Recall the Remainder Theorem from last section: 
+    * If a polynomial $f(x)$ is divided by $x-k$, then the remainder is $r=f(k)$ 
+* The Factor Theorem is a special case of the Remainder Theorem: 
+    * **Factor Theorem**: A polynomial $f(x)$ has a factor $x-k$ if and only if $f(k)=0$
+
+### Example 
+
+Determine whether the following are factors
+
+::: {layout-ncol=2}
+:::{#col1}
+a. Is $x-2$ a factor of $x^2+2x-4$? 
+:::
+:::{#col2}
+b. Is $x+5$ a factor of $3x^4+15x^3-x^2+25$?
+:::
+:::
+
+\vspace{6em} 
+
+### Example 
+
+Show that $x+3$ is a factor of $f(x)=x^4+3x^3-x-3$. Then factor completely. 
+
+\newpage
+
+### Example - Word problem! 
+
+A roller coaster starts at a height of 34 feet and then goes through an underground tunnel. The function $h(t)=4t^3-21t^2+9t+34$ represents the coaster's height $h$ (in feet) after $t$ seconds, where $0\le t \le 5$. How long is the coaster in the tunnel? 
+
+```{r}
+#| fig-width: 3
+#| fig-height: 3
+#| echo: false 
+
+plot_function(function(x) 4*x^3-21*x^2+9*x+34, xlim=c(-2,6), asp=1/40, x_breaks = -2:6, y_breaks= seq(-100,200,by=50))
+```
+
+\vspace{10em}

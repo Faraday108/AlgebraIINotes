@@ -1,0 +1,19 @@
+{
+  "hash": "f13ec193ddd096775ade1eefcf67af5d",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"3.6 - Quadratic Inequalities\"\nexecute: \n    echo: false\n---\n\n\n\n\n\n\n\n\n\n\n\n::: {.callout-tip icon=\"false\"}\n## Objectives  \n\n* **Graph** quadratic inequalities in **two** variables \n* **Solve** quadratic inequalities in **one** variable \n\n::: \n\nA **quadratic inequality in two variables**, $x$ and $y$, can be written in one of the following forms: \n\n$$\n\\begin{aligned}\ny&<ax^2+bx+c \\\\\ny&>ax^2+bx+c \\\\\ny&\\le ax^2+bx+c \\\\\ny&\\ge ax^2+bx+c\n\\end{aligned}\n$$\n\n::: {.callout-note icon=\"false\"}\n## Graphing a Quadratic Inequality in Two Variables  \n\n**Step 1** \n: Graph the parabola with the equation $y=ax^2+bx+c$. Make the parabola *dashed* for inequalities with $<$ or $>$ and *solid* for inequalities with $\\le$ or $\\ge$\n\n**Step 2** \n: Test a point $(x,y)$ that does not lie on the parabola to determine whether the point is a solution of the inequality. A convenient test point often has $x$-coordinate 0. \n\n**Step 3** \n: When the test point is a solution, shade the region of the plane that contains the point. When the test point is not a solution, shade the region that does not contain the point\n\n::: \n\n### Example 1 \nGraph $y < -x^2-2x-1$ \n\n\n\n\n\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](3.6_files/figure-pdf/unnamed-chunk-1-1.pdf){width=70%}\n:::\n:::\n\n\n\n\n\n\n\n\n## Graphing a System of Quadratic Inequalities \n\n* A **system of quadratic inequalities** is a set of two or more quadratic inequalities in the same variables \n* Graphing follows the same procedures, except the shaded region is the *overlap* the solution of all the graphs \n\n### Example 2 \nGraph the system of quadratic inequalities: \n\n$$\n\\begin{aligned}\ny&<-x^2+3 \\\\\ny&\\ge x^2+2x-3\n\\end{aligned}\n$$\n\n\n\n\n\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](3.6_files/figure-pdf/unnamed-chunk-2-1.pdf){width=70%}\n:::\n:::\n\n\n\n\n\n\n\n\n## Solving quadratic inequalities in one variable \n\nA **quadratic inequality in one variables**, $x$, can be written in one of the following forms: \n\n$$\n\\begin{aligned}\n0&<ax^2+bx+c \\\\\n0&>ax^2+bx+c \\\\\n0&\\le ax^2+bx+c \\\\\n0&\\ge ax^2+bx+c\n\\end{aligned}\n$$\n\nYou can solve quadratic inequalities using algebraic methods or graphs \n\n### Example 3 \n\nSolve $x^2-4x-4<0$ algebraically \n\n**Step 1** \n: First, write and solve the equation obtained by replacing $<$ with $=$ \n\n\\vspace{4em} \n\n* The numbers _______ are the *critical values* of the original inequality. \n* Plot them on a number line, using _______ dots. \n* The critical values divide the number line into three intervals. Test an $x$-value in each to determine whether it satisfies the inequality. \n\n\n\n\n\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](3.6_files/figure-pdf/unnamed-chunk-3-1.pdf)\n:::\n:::\n\n\n\n\n\n\n\n\n### Example 4 \n\nSolve $3x^2-x-5 \\ge 0$ by graphing \n\n* The solution consists of the $x$-values for which the graph $y=3x^2-x-5$ lies on or above the $x$-axis. \n* Find the $x$-intercepts, sketch the parabola. \n\n\\vspace{10em} \n\n### Example 5 \n\nAn archaeologist is roping off a rectangular region of land to dig for artifacts. The region must have a perimeter of 440 feet and an area of at least 8000 square feet. Describe the possible lengths of the archaeological site. \n\n\\vspace{10em}",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {
+      "knitr": [
+        "{\"type\":\"list\",\"attributes\":{},\"value\":[]}"
+      ]
+    },
+    "preserve": null,
+    "postProcess": false
+  }
+}

@@ -1,0 +1,170 @@
+---
+title: "2.4 - Modeling with Quadratic Functions"
+---
+
+{{< include preamble.qmd >}}
+
+::: {.callout-tip icon="false"}
+## Objectives  
+
+* Write equations of quadratic functions using vertices and $x$-intercepts 
+* Write quadratic equations to model data sets
+
+::: 
+
+::: {.callout-note icon="false"}
+## Key Idea: Writing Quadratic Equations 
+
+::: {=latex}
+\begin{tabular}{@{}p{0.45\linewidth}@{\hspace{1em}}p{0.5\linewidth}@{}}
+Given a point and the vertex $(h,k)$ & 
+\makecell[l]{\textbf{Vertex Form:} \\ $y = a(x-h)^2 + k$} \\
+Given a point and the $x$-intercepts $p,q$ & 
+\makecell[l]{\textbf{Intercept Form:} \\ $y = a(x-p)(x-q)$} \\
+Given three points & 
+\makecell[l]{Write and solve a system of 3 \\ equations in 3 variables} \\
+\end{tabular}
+:::
+:::
+
+### Example 1: Writing an equation using the vertex and point 
+
+:::: {layout="[0.5,-.1, 0.5]" fig-pos="H"}
+:::{#firstcol}
+The graph shows the parabolic path of a performer who is shot out of a cannon, where $y$ is the height (in feet) and $x$ is the horizontal distance traveled (in feet). The performer lands in a net 90 feet from the cannon. What is the height of the net? 
+
+:::
+:::{#secondcol}
+
+```{r}
+#| label: fig-fig1
+#| echo: false
+#| warning: false
+#| fig-cap: Human Cannonball
+#| out.width: "100%"
+#| fig-pos: "H"
+
+pts <- data.frame(x=c(0,50,90), y=c(15,35,22.2), label =c("~(0*','~15)", "~(50*','~35)", NA))
+plot_function(function(x) -.008*(x-50)^2+35, 
+              xlim = c(0, 90), 
+              asp=NULL, show_axis_titles = TRUE,
+              x_breaks = seq(0,80,by=20), 
+              y_breaks = seq(0,40,by=10)) + 
+    labs(x="Horizontal Distance (feet)", y="Height (feet)") + 
+    geom_point(data=pts, aes(x=x,y=y), color="red", size=3) + 
+    geom_text_repel(data=pts, aes(x=x,y=y,label=label), parse=TRUE)
+    
+```
+
+
+:::
+::::
+
+`r spacer(5)`
+
+### Example 2: Writing an equation using a point and $x$-intercepts 
+
+:::: {layout="[0.5,-.1, 0.5]" fig-pos="H"}
+:::{#firstcol}
+A meterologist creates a parabola to predict the temperature tomorrow, where $x$ is the number of hours after midnight and $y$ is the temperature (in degrees Celsius). 
+
+a. Write a function $f$ that models the temperature over time. What is the coldest temperature? 
+b. What is the average rate of change in temperature over the interval in which the temperature is decreasing? Increasing? The average rate of change of a function $f$ from $x_1$ to $x_2$ is the slope of the line connecting $(x_1,f(x_1))$ and $(x_2,f(x_2))$: $\frac{f(x_2)-f(x_1)}{x_2-x_1}$
+
+:::
+:::{#secondcol}
+
+```{r}
+#| label: fig-fig2
+#| echo: false
+#| warning: false
+#| fig-cap: Temperature Forecaset
+#| out.width: "100%"
+#| fig-pos: "H"
+
+pts <- data.frame(x=c(0,4,24), y=c(9.6,0,0), label =c("~(0*','~9.6)", "~(4*','~0)", "~(24*','~0)"))
+plot_function(function(x) .1*(x-4)*(x-24), 
+              xlim = c(0, 27), 
+              asp=NULL, show_axis_titles = TRUE,
+              x_breaks = seq(3,21,by=6), 
+              y_breaks = seq(-10,10,by=10)) + 
+    labs(x="Hours after midnight", y=expression("Temperature ("*degree*C*")")) + 
+    geom_point(data=pts, aes(x=x,y=y), color="red", size=3) + 
+    geom_text_repel(data=pts, aes(x=x,y=y,label=label), parse=TRUE)
+    
+```
+
+
+:::
+::::
+
+`r spacer(5)`
+
+## Writing equations to model data 
+
+* When data have equally spaced inputs ($x$-values), you can analyze patterns in differences of the outputs ($y$-values). 
+    * Linear data has constant *first differences* 
+    * Quadratic data has constant *second differences* 
+
+::: {#tbl-tbl1 tbl-pos="h"}
+```{=latex}
+\begin{tabular}{|l|lllllll|}
+\hline
+$\mathbfit{x}$ & -3 & -2 & -1 & 0 & 1 & 2 & 3 \\
+\hline
+$\mathbfit{f(x)}$ & 9 & 4 & 1 & 0 & 1 & 4 & 9 \\
+\hline
+\end{tabular}
+```
+
+Equally-Spaced $x$-values
+:::
+
+`r spacer(3)` 
+
+### Example 3: Using Quadratic Regression 
+
+* For data that is not regularly spaced but shows a quadratic relationship, use technology to find the quadratic equation 
+* Using @tbl-tbl2, find the approximate best gas mileage 
+
+::: {#tbl-tbl2 tbl-pos="h"}
+```{=latex}
+\begin{tabular}{|p{2cm}|p{2cm}|}
+\hline
+\textbf{Miles per hour, $x$} & \textbf{Miles per gallon, $y$} \\
+\hline
+20 & 14.5 \\
+24 & 17.5 \\
+30 & 21.2 \\
+36 & 23.7 \\
+40 & 25.2 \\
+45 & 25.8 \\
+50 & 25.8 \\
+56 & 25.1 \\
+60 & 24.0 \\
+70 & 19.5 \\
+\hline
+\end{tabular}
+```
+
+Fuel efficiency of a vehicle at different speeds
+:::
+
+Because the $x$-values in @tbl-tbl2 are not evenly spaced, we cannot analyze the differences and must use technology to model the data. 
+
+**Step 1** Enter the data from the table and create a scatter plot. 
+
+* In Desmos: add a table and enter $x$ into one column and $y$ into a second 
+* In a TI: $\key{stat} \: \key{enter}$ and enter $x$ into $L_1$ and $y$ into $L_2$
+
+**Step 2** Find the quadratic equation using technology. 
+
+* In Desmos use $y_1\sim ax_1^2 + bx_1 + c$ to find the equation. 
+* In a TI: $\key{stat} \: \key{\rightarrow} \: \key{5}: \text{QuadReg}$
+    * Make sure that `Xlist:` and `Ylist:` show the columns where you put the $x$ and $y$ values. If not, use $\key{2nd}$ and keys 1-9 to change to desired list. 
+    * Store regression equation for graphing using `Store RegEQ: Y1`
+        * `Y1` hotkey: $\key{alpha} \: \key{trace} \: \key{1}$
+        * `Y1` menu: $\key{vars} \: \key{\rightarrow}$ to open `Y-Vars` menu, $\key{1}$ to open `Function...` menu, and finally $\key{1}: \text{Y1}$ 
+    * $\key{enter}$ Calculate
+
+**Step 3** Graph the regression equation with the scatter plot. What is the best gas mileage? 

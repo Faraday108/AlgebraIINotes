@@ -1,0 +1,15 @@
+{
+  "hash": "5216a7354a54ee92b77214bc0da489b9",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"3.3\"\n---\n\n\n\n\n\n\n\n\n\n\n\n::: {.callout-tip icon=\"false\"}\n## Objectives  \n\n* Solve quadratic equations and rewrite quadratic functions by completing the square\n\n::: \n\n\\begin{figure}[h]\n\\centering\n\\begin{tikzpicture}[scale=0.6]\n% Square for x^2\n\\draw[fill=blue!20] (0,0) rectangle (2,2);\n\\node at (1,1) {$x^2$};\n\n% Rectangles for 6x = 6 small x rectangles (3 on each side)\n\\draw[fill=green!20] (2,0) rectangle (5,2);\n\\node at (3.5,1) {$6x$};\n\n% Add missing square\n\\draw[fill=red!20] (5,0) rectangle (5.5,0.5);\n\\node at (5.25,0.25) {$9$};\n\n% Labels\n\\node[below] at (1,0) {$x$};\n\\node[below] at (3.5,0) {$3$};\n\\node[left] at (0,1) {$x$};\n\\node[left] at (0,0.5) {$3$};\n\\end{tikzpicture}\n\\caption{Visualizing completing the square: $(x+3)^2 = x^2 + 6x + 9$.}\n\\end{figure}",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

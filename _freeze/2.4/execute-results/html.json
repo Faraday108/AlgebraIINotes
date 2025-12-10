@@ -1,0 +1,15 @@
+{
+  "hash": "1555debbccb97c435157cbe3fdb2d28c",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"2.4 - Modeling with Quadratic Functions\"\n---\n\n\n\n\n\n\n\n\n\n::: {.callout-tip icon=\"false\"}\n## Objectives  \n\n* Write equations of quadratic functions using vertices and $x$-intercepts \n* Write quadratic equations to model data sets\n\n::: \n\n::: {.callout-note icon=\"false\"}\n## Key Idea: Writing Quadratic Equations \n\n::: {=latex}\n\\begin{tabular}{@{}p{0.45\\linewidth}@{\\hspace{1em}}p{0.5\\linewidth}@{}}\nGiven a point and the vertex $(h,k)$ & \n\\makecell[l]{\\textbf{Vertex Form:} \\\\ $y = a(x-h)^2 + k$} \\\\\nGiven a point and the $x$-intercepts $p,q$ & \n\\makecell[l]{\\textbf{Intercept Form:} \\\\ $y = a(x-p)(x-q)$} \\\\\nGiven three points & \n\\makecell[l]{Write and solve a system of 3 \\\\ equations in 3 variables} \\\\\n\\end{tabular}\n:::\n:::\n\n### Example 1: Writing an equation using the vertex and point \n\n:::: {layout=\"[0.5,-.1, 0.5]\" fig-pos=\"H\"}\n:::{#firstcol}\nThe graph shows the parabolic path of a performer who is shot out of a cannon, where $y$ is the height (in feet) and $x$ is the horizontal distance traveled (in feet). The performer lands in a net 90 feet from the cannon. What is the height of the net? \n\n:::\n:::{#secondcol}\n\n\n\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![Human Cannonball](2.4_files/figure-html/fig-fig1-1.png){#fig-fig1 fig-pos='H' width=100%}\n:::\n:::\n\n\n\n\n\n\n\n:::\n::::",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

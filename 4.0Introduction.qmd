@@ -1,0 +1,29 @@
+---
+title: "Chapter 4 Introduction"
+---
+
+{{< include preamble.qmd >}}
+
+* In **Chapter 1** we studied $x$ 
+* In **Chapter 2 and 3** we studied $x^2$ 
+* Now in **Chapter 4** we will study $x^3$, $x^4$, ..., $x^n$ 
+
+
+**4.1:** Graphing Polynomials 
+
+**4.2:** Adding, subtracting, multiplying polynomials 
+
+**4.3:** Dividing polynomials 
+
+**4.4:** Factoring polynomials 
+
+**4.5:** Solving polynomial equations 
+
+**4.6:** The fundamental theorem of algebra 
+
+**4.7:** Transformations of polynomial functions 
+
+**4.8:** Analyzing graphs of polynomial functions 
+
+**4.9:** Modeling with polynomial functions 
+

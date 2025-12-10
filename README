@@ -1,0 +1,2 @@
+I've endeavored to place functions and templates that are useful across multiple guided notes into the "GuidedNotesPackage" package. 
+To access these, load `library(GuidedNotesPackage)`. 

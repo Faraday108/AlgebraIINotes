@@ -1,0 +1,79 @@
+project:
+  type: book
+
+execute: 
+  echo: false
+  cache: true
+  warning: false
+  freeze: auto
+
+book:
+  title: "Algebra II Notes"
+  author: "Nathan Young"
+  date: today
+  chapters:
+    - index.qmd
+#    - part: 1.0Introduction.qmd
+#      chapters: 
+#        - 1.4.qmd
+#    - part: 2.0Introduction.qmd
+#      chapters: 
+#        - 2.1.qmd
+#        - 2.2.qmd
+#        - 2.4.qmd
+    - part: 3.0Introduction.qmd
+      chapters:
+#        - 3.1.qmd
+#        - 3.2.qmd
+        - 3.3.qmd
+#        - 3.4.qmd
+#        - 3.5.qmd
+#        - 3.6.qmd
+    - part: 4.0Introduction.qmd 
+      chapters: 
+        - 4.1.qmd
+        - 4.2.qmd
+        - 4.3.qmd
+        - 4.4.qmd
+        - 4.5.qmd
+        - 4.6.qmd
+        - 4.7.qmd
+        - 4.8.qmd
+
+#bibliography: references.bib
+
+format:
+  html:
+    theme: cosmo
+    number-sections: false
+    include-in-header:
+        - file: macros.html
+
+  pdf:
+    fig-pos: "H"
+    number-sections: false
+    geometry: 
+      - top=0.8in
+      - bottom=0.8in
+      - left=0.75in
+      - right=0.75in
+    documentclass: scrreprt  # Allows more flexible margin control
+    include-in-header:
+      text: |
+        \newcommand{\blank}{\underline{\phantom{00000}}}
+        \newcommand{\blanker}[1]{\underline{\makebox[#1]{}}}
+        \newcommand{\key}[1]{\fbox{\texttt{#1}}}
+        \newcommand{\spacerule}[1][1.0]{\vspace{-1pt}\begin{center}\rule{#1\textwidth}{0.4pt}\end{center}\vspace{-4pt}}
+        \usepackage{xcolor}
+        \usepackage{multicol}
+        \usepackage{multirow}
+        \usepackage{amsmath}
+        \usepackage{makecell}
+        \usepackage{array}
+        \usepackage{tabularx}
+        \usepackage{tikz}
+        \usetikzlibrary{arrows.meta}
+        
+
+editor: source
+engine: knitr

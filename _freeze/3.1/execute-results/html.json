@@ -1,0 +1,15 @@
+{
+  "hash": "d0e91e3b5fbdf85650f219c2cdb2b0cb",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"3.1 - Solving Quadratic Equations\"\n---\n\n\n\n\n\n\n\n\n\n\n\n::: {.callout-tip icon=\"false\"}\n## Objectives  \n\n* Solve quadratic equations graphically and algebraically\n\n::: \n\n::: {.callout-note icon=\"false\"}\n## Definition - Solving Quadratic Equations\n\nA *quadratic equation in one variable* is an equation that can be written in the standard form: \n\n$ax^2 + bx + c = 0$ \n\nWhere $a$, $b$, and $c$ are real numbers and $a\\ne0$ \n\nA *root of an equation* is a solution of the equation. \n\nYou can solve: \n\n\n\n\n\n\n\n\n```{=latex}\n\\begin{tabularx}{\\textwidth}{@{}lX@{}}\n\\textbf{By graphing} & Find the $x$-intercepts of the graph of the related function $y = ax^2 + bx + c$. \\\\\n\\textbf{Using square roots} & Write the equation in the form $u^2 = d$, where $u$ is an algebraic expression, and solve by taking the square root of each side. \\\\\n\\textbf{By factoring} & Write the quadratic equation $ax^2 + bx + c = 0$ in factored form and solve using the Zero-Product Property. \\\\\n\\end{tabularx}\n```\n\n\n\n\n\n\n\n\n::: \n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

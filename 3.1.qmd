@@ -1,0 +1,151 @@
+---
+title: "3.1 - Solving Quadratic Equations"
+---
+
+{{< include preamble.qmd >}}
+
+::: {.callout-tip icon="false"}
+## Objectives  
+
+* Solve quadratic equations graphically and algebraically
+
+::: 
+
+::: {.callout-note icon="false"}
+## Definition - Solving Quadratic Equations
+
+* A *quadratic equation in one variable* is an equation that can be written in the standard form: 
+$$ax^2 + bx + c = 0$$
+
+Where $a$, $b$, and $c$ are real numbers and $a\ne0$ 
+
+A *root of an equation* is a solution of the equation. 
+
+\vspace{1em}
+
+[To solve a quadratic equation (Algebra I techniques):]{.underline}
+
+```{=latex}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\textbf{By graphing} & Find the $x$-intercepts of the graph of the related function $y = ax^2 + bx + c$. \\
+\textbf{Using square roots} & Write the equation in the form $u^2 = d$, where $u$ is an algebraic expression, and solve by taking the square root of each side. \\
+\textbf{By factoring} & Write the quadratic equation $ax^2 + bx + c = 0$ in factored form and solve using the Zero-Product Property. \\
+\end{tabularx}
+```
+
+::: 
+
+### Example 1: Solving with graphing 
+Solve each equation by graphing. 
+
+:::: {layout="[0.5,-.1, 0.5]" fig-pos="H"}
+:::{#firstcol}
+
+a. $x^2-x-6=0$ 
+
+Is the equation in standard form? 
+
+`r spacer(1)`
+
+Graph the related function below
+
+```{r}
+#| label: fig-fig1
+#| echo: false
+#| out.width: "80%"
+#| fig-pos: "H"
+library(ggrepel)
+blank_axes(xlim=c(-3.5,4.5),ylim=c(-4,9),x_breaks = seq(-4,4,2),y_breaks=seq(-4,8,2), asp="square")
+```
+
+:::
+:::{#secondcol}
+b. $-2x^2-2=4x$ 
+
+Is the equation in standard form? 
+
+`r spacer(1)`
+
+Graph the related function below
+
+```{r}
+#| label: fig-fig2
+#| echo: false
+#| out.width: "80%"
+#| fig-pos: "H"
+library(ggrepel)
+blank_axes(xlim=c(-4,3),ylim=c(-12,1),x_breaks = seq(-4,3,1), y_breaks=seq(-12,1,2), asp="square")
+```
+:::
+::::
+
+## Solving Algebraically 
+### Example 2: Solving with square roots 
+
+Solve each following equation using square roots
+
+a. $4x^2-31=49$ 
+
+`r spacer(4)`
+
+b. $3x^2 + 9 = 0$
+
+`r spacer(4)`
+
+c. $\frac{2}{5}(x+3)^2=5$ 
+
+`r spacer(4)`
+
+::: {.callout-note icon="false"}
+## Zero-Product Property 
+
+```{=latex}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\textbf{Words} & If the product of two expressions is zero, then one or both of the expressions equals zero \\
+\textbf{Algebra} & If $A$ and $B$ are expressions and $AB=0$, then $A=0$ or $B=0$ \\
+\end{tabularx}
+```
+
+:::
+
+### Example 3: Solving with factoring 
+Solve $x^2-4x=45$ by factoring 
+
+\vspace{4em}
+
+::: {.callout-note icon="false"}
+## Zeros of a function 
+
+You know the $x$-intercepts of the graph of $f(x)=a(x-p)(x-q)$ are $p$ and $q$. Because the value of the function is zero when $x=p$ and $x=q$, the numbers $p$ and $q$ are called *zeros* of the function. 
+A **zero of a function** $f$ is an $x$-value for which $f(x)=0$
+
+:::
+
+### Example 4: Find the zeros 
+
+Find the zeros of $f(x)=2x^2-11x+12$ 
+
+\vspace{4em}
+
+### Example 5: Solving real-life problems 
+A streaming service company charges \$6 per month and has 15 million subscribers. For each \$1 increase in price, the company loses 1.5 million subscribers. How much should the company charge to maximize monthly revenue? What is the maximum monthly revenue? 
+
+**Step 1**  
+: Define the variables 
+
+\vspace{1em}
+
+**Step 2**
+: Write a verbal model. Then write a quadratic function in intercept form 
+
+\vspace{3em}
+
+**Step 3** 
+: Identify the zeros and find their average. Then find how much each subscription should cost to maximize monthly revenue. 
+
+\vspace{3em}
+
+**Step 4** 
+: Find the maximum monthly revenue
+
+\vspace{3em}

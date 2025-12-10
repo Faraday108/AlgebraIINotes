@@ -1,0 +1,154 @@
+---
+title: "4.3 - Dividing Polynomials"
+---
+
+{{< include preamble.qmd >}}
+
+Recall integer division: 
+
+* When dividing a number $n$ by a divisor $d$, you get a quotient $q$ and a remainder $r$ 
+
+$$
+\frac{n}{q}=q+\frac{r}{q}
+$$
+
+For example: 
+
+$$
+\frac{19}{4}=4+\frac{3}{4}
+$$
+
+Let's rewrite this for polynomials: 
+
+* When dividing a polynomial $f(x)$ by a nonzero polynomial divisor $d(x)$, you get a quotient polynomial $q(x)$ and a remainder polynomial $r(x)$. 
+
+$$
+\frac{f(x)}{d(x)}=q(x)+\frac{r(x)}{d(x)}
+$$
+
+* The degree of the divisor $d(x)$ should be less than or equal to the dividend $f(x)$ 
+* The degree of the remainder $r(x)$ must be less than the degree of the divisor 
+* If the remainder is 0, the divisor *divides evenly* into the dividend 
+
+## Polynomial Long Division 
+
+Divide $2x^4+3x^3+5x-1$ by $x^2+3x+2$ 
+
+* Write in the same format you use when dividing numbers 
+* Include a "0" as the coefficient for missing terms 
+* Divide the term with the highest power in what is left of the dividend by the first term of the divisor 
+
+\vspace{10em} 
+
+### Example - Polynomial Long Division 
+
+* Do on the board! 
+
+::: {layout-ncol=3}
+:::{#col1}
+a. $(2x^2-5x-3)\div(x-3)$
+:::
+:::{#col2}
+b. $(4x^2+3x-11)\div(x+1)$
+:::
+:::{#col3}
+c. $(x^3-x^2-2x+8)\div(x-1)$
+:::
+:::
+
+\vspace{10em}
+
+## Synthetic Division 
+
+* Shortcut for dividing polynomials by binomials of the form $x-k$ 
+
+Divide $-x^3+4x^2+9$ by $x-3$ 
+
+**Procedure:** 
+
+**Step 1** 
+: Write coefficients of dividend in order of descending exponents. Include "0" for missing terms. Write $k$ to the left of the vertical bar. 
+
+**Step 2** 
+: Bring down the leading coefficient. Multiply the leading coefficient by $k$. Write the product under the second coefficient. Add. 
+
+**Step 3** 
+: Multiply the previous sum by $k$. Write the product under the next coefficient. Add. Repeat. 
+
+```{tikz}
+#| fig-align: center
+
+\begin{tikzpicture}[every node/.style={inner sep=2pt}]
+% Draw division bar
+\draw (0,0) -- (4,0);
+\draw (0,0) -- (0,2.2);
+    
+% Dividend coefficients
+\node at (0.5,1.8) {-1};
+\node at (1.5,1.8) {4};
+\node at (2.5,1.8) {0};
+\node at (3.5,1.8) {9};
+    
+% Divisor value
+\node at (-0.5,1.8) {$3$};
+\end{tikzpicture}
+```
+
+\vspace{4em} 
+
+### Example - Synthetic Division 
+
+* Do on the board! 
+
+::: {layout-ncol=3}
+:::{#col1}
+a. Divide $3x^3-2x^2+2x-5$ by $(x+1)$ 
+:::
+:::{#col2}
+b. Divide $x^3-3x^2-7x+6$ by $(x-2)$
+:::
+:::{#col3}
+c. Divide $2x^3-x-7$ by $(x+3)$
+:::
+:::
+
+\vspace{10em}
+
+## Remainder Theorem 
+
+* The remainder in synthetic division has an important interpretation: 
+* When you divide a polynomial $f(x)$ by $d(x)=x-k$, the result is: 
+
+$$
+\begin{aligned}
+\frac{f(x)}{d(x)}=q(x)+\frac{r(x)}{d(x)} & \qquad \color{red}{\text{Polynomial Division}} \\ 
+\frac{f(x)}{\color{red}{x-k}}=q(x)+\frac{r(x)}{\color{red}{x-k}} &\qquad \color{red}{\text{Substitute x-k for d(x)}} \\
+f(x)=(x-k)q(x)+r(x) & \qquad \color{red}{\text{Multiply both sides by x-k}}\\
+\end{aligned}
+$$
+Because either $r(x)=0$ or the degree of $r(x)$ is less than the degree of $x-k$ you know that $r(x)$ is a constant function. So, let $r(x)=r$ where $r$ is a real number, and evaluate $f(k)$
+
+$$
+\begin{aligned}
+f(\textcolor{red}{k})&=(\textcolor{red}{k}-k)q(\textcolor{red}{k})+r \\
+f(k)&=r
+\end{aligned}
+$$
+
+This result is the *Remainder Theorem* 
+
+::: {.callout-note icon="false"}
+## The Remainder Theorem  
+
+If a polynomial $f(x)$ is divided by $x-k$, then the remainder is $r=f(k)$. 
+
+::: 
+
+* The remainder theorem tells you that synthetic division can be used to evaluate a polynomial function. 
+* To evaluate $f(x)$ when $x=k$, divide $f(x)$ by $x-k$. The remainder will be $f(k)$. 
+
+### Example - The Remainder Theorem 
+
+Use synthetic division to evaluate $f(x)=5x^3-x^2+13x+29$ when $x=-4$ 
+
+\vspace{8em}

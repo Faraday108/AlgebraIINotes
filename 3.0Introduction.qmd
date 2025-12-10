@@ -1,0 +1,18 @@
+---
+title: "Chapter 3 - Quadratic Equations and Complex Numbers"
+---
+
+## Sections 
+
+* **3.1 Solving Quadratic Equations** 
+    * Using techniques from Algebra I: graphing, square roots, and factoring 
+* **3.2 Complex Numbers** 
+    * Define a new number $\sqrt{-1}=i$ 
+* **3.3 Completing the Square** 
+    * What do we do when we can't factor or use roots to solve a quadratic? Develop a solution method that will work for *any* quadratic equation 
+* **3.4 Using the Quadratic Formula** 
+    * Don't love completing the square? The Quadratic Formula streamlines the process to a single formula 
+* **3.5 Solving Nonlinear Systems of Equations** 
+    * Extend methods of solving linear systems of equations to non-linear systems
+* **3.6 Quadratic Inequalities** 
+    * Extend linear inequality concepts to quadratic systems 

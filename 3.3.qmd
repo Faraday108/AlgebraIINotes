@@ -1,0 +1,144 @@
+---
+title: "3.3 - Completing the Square"
+---
+
+{{< include preamble.qmd >}}
+
+::: {.callout-tip icon="false"}
+## Objectives  
+
+* Solve quadratic equations and rewrite quadratic functions by completing the square
+
+::: 
+
+## Solving quadratic equations using square roots 
+
+* Previously, solved equations of form $u^2=d$ 
+* Also works when one side of an equation is a perfect square trinomial and the other side is a constant $\text{perfect square trinomial}=d$
+
+### Example 1 
+
+Solve $x^2-16x+64=100$
+
+$\color{red}{\text{Write the equation}}$ 
+
+$\color{red}{\text{Write the left side as a binomial squared}}$ 
+
+$\color{red}{\text{Take square root of each side}}$ 
+
+$\color{red}{\text{Add 8 to each side}}$ 
+
+## Solving quadratic equations by completing the square 
+
+* In Example 1 the expression $x^2-16x+64$ is a perfect square trinomial because it can be written as $(x-8)^2$ 
+* If the given expression is not a perfect square trinomial, we can **complete the square** to make it a perfect square trinomial. 
+
+\begin{tabular}{@{}p{0.2\linewidth}@{\hspace{1em}}p{0.75\linewidth}@{}}
+\textbf{Words} & To complete the square for the expression $x^2+bx$, add $\left(\frac{b}{2}\right)^2$. \\
+\textbf{Diagrams} & 
+\begin{tikzpicture}[scale=0.6]
+% Square for x^2
+\draw[fill=blue!20] (0,0) rectangle (2,2);
+\node at (1,1) {$x^2$};
+
+% Rectangle for bx
+\draw[fill=green!20] (2,0) rectangle (6,2);
+\draw[dashed] (4,0) -- (4,2);
+\node[fill=green!20] at (4,1) {$bx$};
+
+% Dashed rectangle for b/2
+\draw[dashed] (0,-2) rectangle (2,0);
+
+% Draw arrow from bx to b/2
+\draw [-{Latex[length=4mm]}] (5,-.125) .. controls (5,-.75) and (3.5625,-1) .. (2.125,-1);
+
+% Labels
+\node[above] at (1,2) {$x$};
+\node[above] at (4,2) {$b$};
+\node[left] at (0,1) {$x$};
+
+% Arrow between figures
+\draw [line width=.5mm, -{Latex[length=4mm]}] (6.5,0) to (8,0);
+
+%% Second figure 
+\draw[fill=blue!20] (9,0) rectangle (11,2);
+\node at (10,1) {$x^2$};
+
+% Rectangle for (b/2)^2
+\draw[dashed] (11,-2) rectangle (13,0);
+\node at (12,-1) {$(\frac{b}{2})^2$};
+
+% Rectangles for b/2x
+\draw[fill=green!20] (11,0) rectangle (13,2);
+\node[fill=green!20] at (12,1) {$(\frac{b}{2})x$};
+\draw[fill=green!20] (9,-2) rectangle (11,0);
+\node[fill=green!20] at (10,-1) {$(\frac{b}{2})x$};
+
+
+% Labels
+\node[above] at (10,2) {$x$};
+\node[above] at (12,2) {$\frac{b}{2}$};
+\node[left] at (9,1) {$x$};
+\node[left] at (9,-1) {$\frac{b}{2}$};
+
+\end{tikzpicture} \\
+\textbf{Algebra} & $x^2+bx+\left(\frac{b}{2}\right)^2=(x+\frac{b}{2})(x+\frac{b}{2})=(x+\frac{b}{2})^2$ \\
+\end{tabular}
+
+### Example 2 
+Complete the square for the expression $x^2 + 14x$ then factor the trinomial 
+
+**Step 1** 
+: Find $\left(\frac{b}{2}\right)^2$
+
+\vspace{3em}
+
+**Step 2** 
+: Add the result to $x^2+bx$ 
+
+\vspace{3em}
+
+::: {.callout-note icon="false"}
+### Solving with completing the square  
+
+*Completing the square can be used to solve any quadratic equation* 
+
+**Step 1** 
+: Write equation in form $x^2+bx=d$ 
+
+**Step 2** 
+: Complete the square, adding $\left(\frac{b}{2}\right)^2$ to *both* sides. 
+
+::: 
+
+### Example 3 
+
+Solve $x^2-10x+7=0$ by completing the square. 
+
+\vspace{7em} 
+
+### Example 4 
+
+Solve $3x^2+12x+15=0$ by completing the square. Is $a=1$?
+
+\vspace{7em}
+
+## Writing quadratic functions in vertex form 
+
+* Recall vertex form $y=a(x-h)^2+k$ 
+
+### Example 5
+
+Write $y=x^2-12x+18$ in vertex form
+
+\vspace{5em}
+
+### Example 6 
+
+The height $y$ (in feet) of a baseball $t$ seconds after it is hit can be modeled by the function 
+
+$y=-16t^2+96t+3$ 
+
+Find the maximum height of the baseball. How long does it take the ball to hit the ground? 
+
+* **Interpret the question**: what are we looking for? How do we find it? 

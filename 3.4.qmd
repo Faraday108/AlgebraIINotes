@@ -1,0 +1,176 @@
+---
+title: "3.4 - Using the Quadratic Formula"
+---
+
+{{< include preamble.qmd >}}
+
+::: {.callout-tip icon="false"}
+## Objectives  
+
+* Solve quadratic equations using the quadratic formula 
+* Find and interpret the discriminant of an equation 
+
+::: 
+
+## The picture so far: solving quadratic equations toolkit 
+
+* Graphing - useful for approximations 
+* Square roots - works when you have a perfect square 
+* Factoring - great if the equation factors 
+* Completing the square - can solve *any* quadratic equation, but can get difficult when fractions show up 
+* $\color{red}{\text{Final tool - the Quadratic Formula}}$ - can solve *any* quadratic equation, but is slow and difficult to simplify 
+
+## How to derive the quadratic formula 
+
+* Complete the square on $ax^2+bx+c=0$ 
+
+**Step 1** Subtract $c$ from both sides
+
+**Step 2** Divide both sides by $a$
+
+**Step 3** Add $\left(\frac{b}{2a}\right)^2$ to both sides
+
+**Step 4** Factor the left side to a binomial squared  
+and combine fractions on right side
+
+**Step 5** Take the square root of both sides 
+
+**Step 6** Subtract $\frac{b}{2a}$ from both sides
+
+**Step 7** Combine the two fractions 
+
+::: {.callout-note icon="false"}
+## The Quadratic Formula 
+
+The solutions of the quadratic function $ax^2 + bx + c = 0$ are: 
+
+$$
+x=-\frac{-b\pm\sqrt{b^2-4ac}}{2a}
+$$
+
+Where $a$, $b$, and $c$ are real numbers and $a\ne0$
+
+::: 
+
+### Example 1: Solving an equation with two real solutions 
+Solve $x^2+3x=5$ using the quadratic formula 
+
+* Is the equation in standard form? 
+
+\vspace{4cm}
+
+### Example 2: Solving an equation with one real solution 
+Solve $25x^2-8x=12x-4$ using the quadratic formula 
+
+* Is the equation in standard form? 
+
+\vspace{4cm} 
+
+### Example 3: Solving an equation with imaginary solutions 
+Solve $-x^2+4x=13$ using the quadratic formula 
+
+* Is the equation in standard form? 
+
+\vspace{4cm}
+
+## Analyzing the discriminant 
+
+* In the Quadratic Formula, the expression $b^2-4ac$ is called the *discriminant* of the associated equation $ax^2+bx+c=0$ 
+* You can analyze the discriminant of a quadratic equation to determine the number and type of solutions of the equation. 
+* Let's revisit the prior three examples: 
+
+:::: {layout="[0.5,-.1,0.5,-.1,0.5]" fig-pos="H"}
+:::{#firstcol}
+**Example 1**: 
+$x^2+3x=5$
+
+* Number and type of solutions: 
+* Value of Discriminant: 
+* Values that give two real solutions: 
+
+:::
+:::{#secondcol}
+**Example 2**: 
+$25x^2-8x=12x-4$
+
+* Number and type of solutions: 
+* Value of Discriminant: 
+* Values that give one real solution: 
+
+:::
+:::{#thirdcol}
+**Example 3**: 
+$-x^2+4x=13$
+
+* Number and type of solutions: 
+* Value of Discriminant: 
+* Values that give no real (two imaginary) solutions: 
+
+:::
+::::
+
+### Example 4 
+Find the discriminant of the quadratic equation and describe the number of solutions of the equation. 
+
+:::: {layout="[0.5,-.1,0.5,-.1,0.5]" fig-pos="H"}
+:::{#firstcol}
+
+a. $x^2-6x+10=0$ 
+
+:::
+:::{#secondcol}
+
+b. $x^2-6x+9=0$ 
+
+:::
+:::{#thirdcol}
+
+c. $x^2-6x+8=0$
+
+:::
+::::
+
+\vspace{4em}
+
+### Example 5 
+Find a possible pair of integer values $a$ and $c$ so that the equation $ax^2 - 4x + c=0$ has: 
+
+a. One real solution 
+
+\vspace{5em} 
+
+b. Two imaginary solutions 
+
+\vspace{5em}
+
+## Solving real life problems  
+
+**Height of a dropped object**: $h=-16t^2+s_0$
+
+* Height $h$ in feet
+* Time $t$ in seconds
+* Initial height $s_0$ 
+
+**Height of a** ***launched*** **or** ***thrown*** **object**: $h=-16t^2+v_0t+s_0$ 
+
+* Initial vertical velocity $v_0$ in feet per second 
+* May be positive (thrown up), 0 (thrown parallel to ground), or negative (thrown down) 
+
+### Example 6 : Board problem
+A juggler tosses a ball into the air. The ball leaves the juggler's hand 4 feet above the ground...
+
+* Group $\theta$: and has an initial vertical velocity of 30 feet per second. Does the ball reach a height of 10 feet?
+
+\vspace{4em}
+
+* Group $\pi$: and has an initial vertical velocity of 30 feet per second. Does the ball reach a height of 25 feet?
+
+\vspace{4em}
+
+* Group $\phi$: and has an initial vertical velocity of 40 feet per second. Does the ball reach a height of 20 feet?
+
+\vspace{4em}
+
+* Group $\delta$: and has an initial vertical velocity of 30 feet per second. Does the ball reach a height of 10 feet?
+
+\vspace{4em}
